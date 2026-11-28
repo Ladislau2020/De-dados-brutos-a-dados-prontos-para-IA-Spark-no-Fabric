@@ -1,0 +1,1241 @@
+review_id,review_date,customer_id,product,city,rating,review_text
+R00724,31/01/2026,C0320,CONTOSO HEADPHONES X2,  Rio de Janeiro,4,Love the Contoso Headphones X2. Setup took five minutes and it just works.
+R00372,2026-04-03,C0563,contoso robot vacuum,Madrid ,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00648,2026/08/15,C0575,contoso air fryer,  Porto,1 stars,Shipping to Porto took three weeks. I almost cancelled the order.
+R01013,2026-08-09,C0171,Contoso Air Fryer,PORTO,4,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00430,2026-03-19,C0548,Contoso Air Fryer,RIO DE JANEIRO,1,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R00114,20/05/2026,C0525,Contoso Air Fryer,seattle,2 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00664,04/09/2026,C0248,contoso coffee maker,Rio de Janeiro , 4 ,Adorei o Contoso Coffee Maker! Chegou a Rio de Janeiro em dois dias e funciona perfeitamente.
+R01156,2026-03-25,C0510,Contoso Headphones X2,são paulo,1 stars,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00268,02/04/2026,C0529,Contoso Coffee Maker,  London,3,"It's okay. Does what it says, nothing more."
+R01017,2026/04/29,C0506,contoso laptop stand,Seattle,1,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R00710,2026-04-01,C0128,contoso air fryer,seattle, 2 ,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R01190,08/10/2026,C0281,Contoso Headphones X2,  Bogotá, 4 ,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00081,Apr 30 2026,C0045,contoso headphones x2,  Rio de Janeiro,4 stars,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R01133,2026/06/20,C0323,contoso smart watch,barcelona,5 stars,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R00947,2026/05/10,C0470,Contoso Robot Vacuum,madrid,4/5,"It's okay. Does what it says, nothing more."
+R00327,2026-03-08,C0393,CONTOSO HEADPHONES X2,Rio de Janeiro ,2/5,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00005,24/01/2026,C0297,Contoso Smart Watch,SEATTLE,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00364,2026-09-07,C0304,CONTOSO SMART WATCH,LONDON,4/5,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00927,Feb 18 2026,C0309,contoso laptop stand,lisboa,5/5,"Me encanta el Contoso Laptop Stand, la entrega en Lisboa fue rapidísima."
+R00467,2026/01/10,C0361,contoso smart watch,bogotá, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00691,2026/07/09,C0042,CONTOSO ROBOT VACUUM,CIUDAD DE MÉXICO,4,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00855,Mar 10 2026,C0302,contoso smart watch,Porto,4,"Producto correcto, nada especial. La entrega en Porto fue normal."
+R00490,2026-02-25,C0496,CONTOSO LAPTOP STAND,Rio de Janeiro ,3/5,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00121,2026-05-01,C0150,contoso smart watch,BARCELONA, 3 ,"Buen producto, pero el manual solo viene en inglés."
+R00880,2026/11/05,C0029,Contoso Coffee Maker,porto, 5 ,"Me encanta el Contoso Coffee Maker, la entrega en Porto fue rapidísima."
+R00377,2026-11-17,C0078,Contoso Headphones X2,London ,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Headphones X2.
+R00608,2026/04/14,C0510,contoso coffee maker,London ,2/5,Shipping to London took three weeks. I almost cancelled the order.
+R00369,Jul 15 2026,C0032,contoso robot vacuum,PORTO,2,A entrega para Porto atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00026,2026/09/17,C0136,contoso coffee maker,Porto, 3 ,"Producto correcto, nada especial. La entrega en Porto fue normal."
+R00114,20/05/2026,C0525,Contoso Air Fryer,seattle,2 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00577,2026-03-04,C0415,contoso air fryer,LONDON,5 stars,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00878,Apr 19 2026,C0058,Contoso Coffee Maker,  London, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00299,2026/03/01,C0408,contoso laptop stand,  Madrid,5/5,"Me encanta el Contoso Laptop Stand, la entrega en Madrid fue rapidísima."
+R00437,2026/01/31,C0158,CONTOSO ROBOT VACUUM,Barcelona ,3,"Buen producto, pero el manual solo viene en inglés."
+R00674,2026-07-01,C0571,contoso headphones x2,BOGOTÁ,2,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00811,Oct 28 2026,C0281,CONTOSO AIR FRYER,London,4,The support team in London solved my question about the Contoso Air Fryer the same day.
+R00149,04/02/2026,C0376,contoso robot vacuum,  Bogotá,4,
+R00395,Oct 10 2026,C0184,contoso laptop stand,Ciudad de México ,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00556,03/08/2026,C0334,Contoso Laptop Stand,Bogotá,4/5,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00921,2026/05/31,C0408,Contoso Robot Vacuum,Madrid, 4 ,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00973,Sep 13 2026,C0332,Contoso Headphones X2,RIO DE JANEIRO,4,"Muy buena relación calidad-precio, recomiendo el Contoso Headphones X2."
+R00992,11/10/2026,C0126,contoso headphones x2,LONDON,5,The support team in London solved my question about the Contoso Headphones X2 the same day.
+R00518,Jul 04 2026,C0158,contoso air fryer,SÃO PAULO,,
+R01152,2026/09/02,C0521,Contoso Headphones X2,  Rio de Janeiro,5,   
+R00739,2026/09/20,C0437,contoso headphones x2,  Seattle,5 stars,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R01075,2026/05/05,C0383,CONTOSO ROBOT VACUUM,ciudad de méxico,2 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R01039,2026/06/04,C0470,Contoso Smart Watch,Barcelona,1/5,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00952,2026/09/25,C0572,CONTOSO LAPTOP STAND,SÃO PAULO,1/5,Customer service kept me on hold for an hour. Terrible experience.
+R01074,Mar 25 2026,C0560,Contoso Coffee Maker,São Paulo,2 stars,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R01042,2026-09-02,C0319,contoso air fryer,RIO DE JANEIRO,2,Customer service kept me on hold for an hour. Terrible experience.
+R00221,2026/06/04,C0505,Contoso Air Fryer,São Paulo, 5 ,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00079,2026/08/01,C0520,contoso laptop stand,São Paulo,5/5,"Me encanta el Contoso Laptop Stand, la entrega en São Paulo fue rapidísima."
+R00773,15/04/2026,C0094,Contoso Coffee Maker,Rio de Janeiro ,4,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R00428,Feb 10 2026,C0246,CONTOSO AIR FRYER,Ciudad de México ,5/5,The support team in Ciudad de México solved my question about the Contoso Air Fryer the same day.
+R00123,2026/08/15,C0282,CONTOSO HEADPHONES X2,Bogotá,5/5,"Me encanta el Contoso Headphones X2, la entrega en Bogotá fue rapidísima."
+R00838,11/01/2026,C0160,contoso air fryer,São Paulo ,4,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00461,30/04/2026,C0383,Contoso Robot Vacuum,São Paulo,1,Customer service kept me on hold for an hour. Terrible experience.
+R00949,15/02/2026,C0387,CONTOSO ROBOT VACUUM,Ciudad de México,1/5,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00406,08/02/2026,C0488,contoso smart watch,porto, 2 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00298,2026-08-07,C0302,CONTOSO HEADPHONES X2,Lisboa ,,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00670,Nov 05 2026,C0135,contoso headphones x2,  Seattle,4 stars,"It's okay. Does what it says, nothing more."
+R01104,Jun 12 2026,C0231,contoso smart watch,  Barcelona,3 stars,"Buen producto, pero el manual solo viene en inglés."
+R00501,2026-09-25,C0005,contoso laptop stand,Lisboa,2,Customer service kept me on hold for an hour. Terrible experience.
+R00209,2026-01-07,C0543,CONTOSO COFFEE MAKER,lisboa,,"Producto correcto, nada especial. La entrega en Lisboa fue normal."
+R00803,Apr 21 2026,C0299,CONTOSO LAPTOP STAND,  Porto,2,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R01000,2026-07-29,C0594,Contoso Smart Watch,bogotá,3,"Buen producto, pero el manual solo viene en inglés."
+R00730,2026/10/27,C0045,Contoso Headphones X2,MADRID, 1 ,Customer service kept me on hold for an hour. Terrible experience.
+R00171,16/05/2026,C0053,CONTOSO LAPTOP STAND,  Lisboa, 4 ,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00463,Oct 08 2026,C0145,CONTOSO HEADPHONES X2,Rio de Janeiro,4 stars,"Producto correcto, nada especial. La entrega en Rio de Janeiro fue normal."
+R00736,Sep 23 2026,C0184,contoso laptop stand,london,2,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00805,2026-07-20,C0541,CONTOSO LAPTOP STAND,bogotá,2/5,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00109,23/02/2026,C0159,CONTOSO SMART WATCH,  Seattle, 2 ,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00833,2026/07/25,C0010,Contoso Coffee Maker,  Lisboa,1 stars,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R01099,18/04/2026,C0400,contoso air fryer,  São Paulo,2,Customer service kept me on hold for an hour. Terrible experience.
+R01071,2026/04/17,C0516,CONTOSO AIR FRYER,barcelona,4,"Buen producto, pero el manual solo viene en inglés."
+R00683,2026-04-20,C0524,CONTOSO LAPTOP STAND,são paulo,4,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00355,2026-03-16,C0303,Contoso Headphones X2,Madrid ,4,"It's okay. Does what it says, nothing more."
+R00701,2026/06/15,C0385,Contoso Coffee Maker,Barcelona, 5 ,Love the Contoso Coffee Maker. Setup took five minutes and it just works.
+R00231,2026-02-13,C0146,contoso air fryer,porto,2/5,A entrega para Porto atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00751,Jun 08 2026,C0487,Contoso Air Fryer,Rio de Janeiro ,4,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00233,05/05/2026,C0566,Contoso Smart Watch,porto,3,"It's okay. Does what it says, nothing more."
+R00541,2026/06/20,C0411,Contoso Air Fryer,Porto,4/5,"The Contoso Air Fryer works fine, but the price went up a lot since last year."
+R00920,2026/10/18,C0383,CONTOSO ROBOT VACUUM,Ciudad de México,1 stars,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00883,2026/02/19,C0418,CONTOSO SMART WATCH,Ciudad de México ,1,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R00912,Feb 26 2026,C0126,Contoso Headphones X2,LISBOA,3/5,"Buen producto, pero el manual solo viene en inglés."
+R00559,2026-03-11,C0477,contoso laptop stand,  Seattle, 5 ,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00735,2026-04-18,C0482,CONTOSO HEADPHONES X2,London ,4,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00962,Oct 17 2026,C0340,Contoso Smart Watch,Seattle,5,"Muy buena relación calidad-precio, recomiendo el Contoso Smart Watch."
+R00877,2026/10/11,C0586,CONTOSO COFFEE MAKER,ciudad de méxico, 2 ,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00935,21/08/2026,C0517,Contoso Robot Vacuum,LONDON, 2 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Robot Vacuum parecido mais barato.
+R00785,Mar 28 2026,C0002,Contoso Headphones X2,Ciudad de México,1 stars,A entrega para Ciudad de México atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01019,26/05/2026,C0122,contoso robot vacuum,barcelona,5 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00888,May 13 2026,C0263,contoso coffee maker,PORTO,5,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00536,2026/02/07,C0064,contoso air fryer,  Barcelona,1/5,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00151,Sep 23 2026,C0576,Contoso Coffee Maker,lisboa,5/5,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00167,2026-11-16,C0132,Contoso Air Fryer,  London,2/5,Customer service kept me on hold for an hour. Terrible experience.
+R01033,2026-03-08,C0022,contoso laptop stand,Porto,4/5,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00791,2026/07/02,C0103,Contoso Laptop Stand,  Ciudad de México,1 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00971,2026-07-21,C0496,contoso air fryer,  São Paulo,2,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00537,09/09/2026,C0403,Contoso Smart Watch,  São Paulo,1,Customer service kept me on hold for an hour. Terrible experience.
+R00246,2026/01/31,C0130,CONTOSO ROBOT VACUUM,PORTO, 5 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00529,2026/01/28,C0119,Contoso Headphones X2,RIO DE JANEIRO,4 stars,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00643,2026/01/03,C0517,CONTOSO SMART WATCH,  Seattle,3/5,"It's okay. Does what it says, nothing more."
+R00760,2026/01/06,C0158,contoso robot vacuum,ciudad de méxico, 4 ,"Great value for money, the Contoso Robot Vacuum is worth every cent."
+R00011,2026-06-24,C0301,contoso coffee maker,PORTO,4 stars,
+R00609,2026-08-09,C0393,contoso robot vacuum,london,4 stars,Adorei o Contoso Robot Vacuum! Chegou a London em dois dias e funciona perfeitamente.
+R00183,Mar 31 2026,C0438,CONTOSO SMART WATCH,seattle,3,"It's okay. Does what it says, nothing more."
+R00458,14/10/2026,C0500,contoso laptop stand,São Paulo , 5 ,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00187,03/10/2026,C0254,CONTOSO SMART WATCH,Ciudad de México ,4,"Producto correcto, nada especial. La entrega en Ciudad de México fue normal."
+R01084,Jul 18 2026,C0036,contoso air fryer,  São Paulo, 2 ,A entrega para São Paulo atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01192,31/07/2026,C0532,CONTOSO ROBOT VACUUM,  London,3,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R01018,2026/07/16,C0183,Contoso Robot Vacuum,Ciudad de México, 2 ,A entrega para Ciudad de México atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00004,2026-08-24,C0388,Contoso Smart Watch,Seattle ,1/5,O Contoso Smart Watch parou de funcionar depois de uma semana. Muito decepcionado.
+R01129,2026-09-07,C0327,CONTOSO LAPTOP STAND,  Bogotá,4 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R01004,2026/10/20,C0426,Contoso Coffee Maker,  Rio de Janeiro,5/5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Coffee Maker.
+R00555,27/01/2026,C0162,Contoso Robot Vacuum,  Bogotá,4,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00646,2026/09/22,C0447,Contoso Smart Watch,madrid,4 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00709,2026-07-21,C0080,CONTOSO LAPTOP STAND,São Paulo,2 stars,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R00174,2026/09/30,C0560,contoso air fryer,barcelona,5,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00433,May 08 2026,C0454,Contoso Smart Watch,Ciudad de México, 4 ,Adorei o Contoso Smart Watch! Chegou a Ciudad de México em dois dias e funciona perfeitamente.
+R01138,2026/02/07,C0424,Contoso Smart Watch,PORTO,1,Shipping to Porto took three weeks. I almost cancelled the order.
+R00625,2026/02/12,C0306,Contoso Laptop Stand,  Bogotá,4/5,Adorei o Contoso Laptop Stand! Chegou a Bogotá em dois dias e funciona perfeitamente.
+R00358,2026-04-01,C0192,Contoso Laptop Stand,Rio de Janeiro ,2,A entrega para Rio de Janeiro atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00472,21/05/2026,C0193,Contoso Air Fryer,CIUDAD DE MÉXICO, 2 ,
+R00390,Apr 01 2026,C0040,CONTOSO ROBOT VACUUM,Ciudad de México ,4,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00641,2026-02-13,C0481,Contoso Air Fryer,rio de janeiro,2 stars,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R00058,22/09/2026,C0088,Contoso Robot Vacuum,  Madrid,3 stars,"Producto correcto, nada especial. La entrega en Madrid fue normal."
+R00176,Oct 21 2026,C0405,contoso laptop stand,MADRID,1/5,A entrega para Madrid atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00553,04/10/2026,C0476,CONTOSO ROBOT VACUUM,PORTO,4/5,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R00552,2026-09-13,C0309,contoso headphones x2,  Seattle,4,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00314,2026/04/16,C0420,CONTOSO HEADPHONES X2,Rio de Janeiro,3,"Buen producto, pero el manual solo viene en inglés."
+R00567,Jul 07 2026,C0042,contoso smart watch,lisboa, 5 ,"Muy buena relación calidad-precio, recomiendo el Contoso Smart Watch."
+R00324,2026-04-03,C0500,contoso robot vacuum,BOGOTÁ,n/a,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00415,2026-07-23,C0168,Contoso Smart Watch,MADRID,3/5,"Producto correcto, nada especial. La entrega en Madrid fue normal."
+R00862,Mar 13 2026,C0577,contoso robot vacuum,BARCELONA,4/5,"Me encanta el Contoso Robot Vacuum, la entrega en Barcelona fue rapidísima."
+R00994,2026-09-11,C0392,contoso coffee maker,  Madrid,4,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00772,08/05/2026,C0391,CONTOSO SMART WATCH,rio de janeiro,n/a,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00606,2026-02-25,C0257,contoso robot vacuum,  Madrid, 5 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00851,Mar 26 2026,C0522,contoso laptop stand,London ,3 stars,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00685,Mar 05 2026,C0306,CONTOSO ROBOT VACUUM,Barcelona,4 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00626,2026-10-20,C0535,CONTOSO AIR FRYER,São Paulo ,4,The support team in São Paulo solved my question about the Contoso Air Fryer the same day.
+R00008,Jul 22 2026,C0147,contoso robot vacuum,BARCELONA, 5 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00912,Feb 26 2026,C0126,Contoso Headphones X2,LISBOA,3/5,"Buen producto, pero el manual solo viene en inglés."
+R01091,08/05/2026,C0087,CONTOSO COFFEE MAKER,Barcelona, 5 ,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R00617,02/10/2026,C0295,contoso air fryer,Rio de Janeiro,1/5,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00258,16/04/2026,C0402,contoso robot vacuum,Madrid, 5 ,Adorei o Contoso Robot Vacuum! Chegou a Madrid em dois dias e funciona perfeitamente.
+R00846,2026/10/29,C0244,CONTOSO HEADPHONES X2,barcelona, 2 ,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00584,2026/09/01,C0068,CONTOSO COFFEE MAKER,  São Paulo,5,
+R01163,12/04/2026,C0015,Contoso Coffee Maker,Ciudad de México, 3 ,"Buen producto, pero el manual solo viene en inglés."
+R00776,Mar 21 2026,C0021,contoso air fryer,  London,4,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R00266,2026-04-27,C0046,Contoso Headphones X2,MADRID,4,"Muy buena relación calidad-precio, recomiendo el Contoso Headphones X2."
+R00071,2026/06/15,C0027,Contoso Coffee Maker,SEATTLE,,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R00361,Oct 06 2026,C0095,contoso coffee maker,LONDON, 5 ,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00958,19/02/2026,C0540,contoso robot vacuum,são paulo,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R01007,Oct 17 2026,C0552,CONTOSO LAPTOP STAND,Porto,4,"Me encanta el Contoso Laptop Stand, la entrega en Porto fue rapidísima."
+R00627,Jun 18 2026,C0242,contoso headphones x2,SEATTLE, 5 ,"Muy buena relación calidad-precio, recomiendo el Contoso Headphones X2."
+R01149,14/01/2026,C0451,Contoso Smart Watch,  Rio de Janeiro,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R01179,2026-01-07,C0498,Contoso Laptop Stand,Madrid ,1 stars,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00614,2026/02/03,C0118,contoso laptop stand,MADRID,3,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00094,2026-05-16,C0466,contoso smart watch,porto,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00036,17/07/2026,C0261,Contoso Laptop Stand,  Barcelona,1,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R00828,2026-07-27,C0195,CONTOSO HEADPHONES X2,Bogotá,1 stars,Shipping to Bogotá took three weeks. I almost cancelled the order.
+R01108,Mar 24 2026,C0378,CONTOSO LAPTOP STAND,CIUDAD DE MÉXICO, 3 ,"Producto correcto, nada especial. La entrega en Ciudad de México fue normal."
+R00819,2026/02/06,C0198,CONTOSO LAPTOP STAND,ciudad de méxico,4,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00455,2026-07-15,C0313,CONTOSO COFFEE MAKER,Rio de Janeiro,3/5,"Buen producto, pero el manual solo viene en inglés."
+R00480,Jul 21 2026,C0332,contoso headphones x2,Seattle, 3 ,"Producto correcto, nada especial. La entrega en Seattle fue normal."
+R00836,Jul 22 2026,C0340,Contoso Headphones X2,MADRID, 4 ,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00311,2026-08-22,C0370,CONTOSO HEADPHONES X2,LISBOA,4/5,The support team in Lisboa solved my question about the Contoso Headphones X2 the same day.
+R01060,2026/02/18,C0260,CONTOSO COFFEE MAKER,Seattle,2,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00089,2026/07/15,C0589,contoso air fryer,bogotá,4,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00911,02/06/2026,C0549,Contoso Headphones X2,  Rio de Janeiro,3/5,"Buen producto, pero el manual solo viene en inglés."
+R00727,2026/08/28,C0593,CONTOSO COFFEE MAKER,barcelona,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Coffee Maker.
+R00622,02/02/2026,C0423,contoso smart watch,ciudad de méxico, 2 ,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00351,May 21 2026,C0352,contoso air fryer,  Ciudad de México, 3 ,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R00349,29/10/2026,C0511,Contoso Robot Vacuum,Porto ,2,Customer service kept me on hold for an hour. Terrible experience.
+R00645,2026/03/01,C0046,Contoso Robot Vacuum,  Ciudad de México,5/5,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00637,Feb 15 2026,C0204,contoso robot vacuum,SEATTLE,3,"Buen producto, pero el manual solo viene en inglés."
+R00669,11/01/2026,C0295,CONTOSO ROBOT VACUUM,BARCELONA,2 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00170,2026-09-01,C0378,contoso robot vacuum,London,2 stars,Shipping to London took three weeks. I almost cancelled the order.
+R00431,2026-03-19,C0506,Contoso Air Fryer,lisboa,4 stars,The support team in Lisboa solved my question about the Contoso Air Fryer the same day.
+R00605,2026/10/25,C0410,contoso headphones x2,  Ciudad de México,2,Shipping to Ciudad de México took three weeks. I almost cancelled the order.
+R00376,Jun 06 2026,C0565,Contoso Air Fryer,BOGOTÁ,2,Customer service kept me on hold for an hour. Terrible experience.
+R00782,2026/03/17,C0254,CONTOSO LAPTOP STAND,São Paulo , 2 ,
+R00363,2026-07-15,C0396,contoso robot vacuum,Rio de Janeiro ,5/5,
+R01193,2026/08/09,C0374,Contoso Laptop Stand,madrid,2,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00022,21/03/2026,C0304,Contoso Air Fryer,Madrid,2,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R01195,2026-05-18,C0472,CONTOSO LAPTOP STAND,  London,5 stars,The support team in London solved my question about the Contoso Laptop Stand the same day.
+R00491,Mar 08 2026,C0533,CONTOSO SMART WATCH,  London,4 stars,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00228,2026-10-02,C0112,Contoso Air Fryer,london, 5 ,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00310,2026/02/03,C0519,contoso smart watch,LISBOA,,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00073,2026/06/20,C0108,Contoso Coffee Maker,bogotá,2 stars,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00090,Nov 07 2026,C0294,Contoso Smart Watch,Lisboa ,3/5,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00575,04/04/2026,C0158,Contoso Robot Vacuum,SÃO PAULO,4,"Producto correcto, nada especial. La entrega en São Paulo fue normal."
+R01031,2026/05/14,C0422,contoso air fryer,  Lisboa,4 stars,"Producto correcto, nada especial. La entrega en Lisboa fue normal."
+R00165,Sep 11 2026,C0293,CONTOSO SMART WATCH,Lisboa,5,"Excelente qualidade, o Contoso Smart Watch superou as minhas expectativas."
+R00064,2026-02-28,C0411,contoso headphones x2,Lisboa,2,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00044,17/11/2026,C0282,contoso laptop stand,Madrid,4/5,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R01130,25/06/2026,C0199,Contoso Air Fryer,MADRID, 5 ,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R01040,Apr 24 2026,C0575,contoso air fryer,  Madrid,1/5,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R00510,Oct 30 2026,C0245,CONTOSO SMART WATCH,LONDON,2,Customer service kept me on hold for an hour. Terrible experience.
+R00616,2026/04/16,C0509,CONTOSO ROBOT VACUUM,porto, 1 ,Shipping to Porto took three weeks. I almost cancelled the order.
+R00287,Sep 27 2026,C0001,contoso headphones x2,Seattle , 4 ,The support team in Seattle solved my question about the Contoso Headphones X2 the same day.
+R00313,2026-05-13,C0292,Contoso Robot Vacuum,  Barcelona,1,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R01122,2026-06-18,C0278,CONTOSO SMART WATCH,Lisboa ,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R01174,Apr 16 2026,C0146,CONTOSO AIR FRYER,porto,3/5,
+R00128,11/02/2026,C0359,contoso smart watch,  Seattle, 5 ,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R01045,10/06/2026,C0330,contoso robot vacuum,  Bogotá,4,"Producto correcto, nada especial. La entrega en Bogotá fue normal."
+R00594,2026/03/30,C0030,CONTOSO SMART WATCH,São Paulo, 2 ,Customer service kept me on hold for an hour. Terrible experience.
+R00311,2026-08-22,C0370,CONTOSO HEADPHONES X2,LISBOA,4/5,The support team in Lisboa solved my question about the Contoso Headphones X2 the same day.
+R00483,2026/08/03,C0317,CONTOSO HEADPHONES X2,  São Paulo,4/5,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00694,Mar 12 2026,C0461,CONTOSO AIR FRYER,  Bogotá, 3 ,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R01003,2026-06-30,C0241,contoso laptop stand,Madrid,1,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R00019,2026-06-23,C0255,Contoso Laptop Stand,PORTO,5,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00286,16/10/2026,C0505,CONTOSO ROBOT VACUUM,lisboa, 1 ,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00457,2026-09-01,C0562,contoso headphones x2,são paulo,1,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R01131,09/11/2026,C0585,CONTOSO ROBOT VACUUM,BOGOTÁ,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00509,28/06/2026,C0521,Contoso Air Fryer,  Bogotá,5,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00612,2026-02-01,C0047,Contoso Robot Vacuum,barcelona,2/5,A entrega para Barcelona atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00473,02/11/2026,C0237,CONTOSO ROBOT VACUUM,Seattle,3/5,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R00482,Jul 13 2026,C0045,Contoso Laptop Stand,ciudad de méxico,3,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00543,13/08/2026,C0144,Contoso Laptop Stand,BARCELONA,1,Shipping to Barcelona took three weeks. I almost cancelled the order.
+R00752,04/01/2026,C0457,Contoso Robot Vacuum,  Bogotá,1,O Contoso Robot Vacuum parou de funcionar depois de uma semana. Muito decepcionado.
+R00503,2026/03/22,C0118,Contoso Air Fryer,Porto ,1,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00371,06/06/2026,C0353,Contoso Air Fryer,  London,3,"Producto correcto, nada especial. La entrega en London fue normal."
+R01015,Aug 18 2026,C0461,CONTOSO LAPTOP STAND,  Lisboa,5/5,"Me encanta el Contoso Laptop Stand, la entrega en Lisboa fue rapidísima."
+R01011,2026/11/07,C0294,contoso robot vacuum,rio de janeiro,1,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R01076,2026/08/07,C0592,contoso headphones x2,London ,5,"Muy buena relación calidad-precio, recomiendo el Contoso Headphones X2."
+R00610,Mar 26 2026,C0442,Contoso Headphones X2,london,4 stars,"It's okay. Does what it says, nothing more."
+R01131,09/11/2026,C0585,CONTOSO ROBOT VACUUM,BOGOTÁ,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00125,Jun 14 2026,C0514,Contoso Laptop Stand,Lisboa,1 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00706,24/01/2026,C0547,CONTOSO SMART WATCH,Rio de Janeiro,4/5,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00082,2026/03/06,C0103,contoso laptop stand,São Paulo,,Shipping to São Paulo took three weeks. I almost cancelled the order.
+R01136,05/05/2026,C0334,CONTOSO AIR FRYER,  Madrid,4,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00570,2026/08/20,C0068,Contoso Coffee Maker,  Bogotá,4,"Producto correcto, nada especial. La entrega en Bogotá fue normal."
+R00277,Jul 27 2026,C0570,CONTOSO SMART WATCH,Madrid , 4 ,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00804,Apr 02 2026,C0402,contoso laptop stand,RIO DE JANEIRO,4,The support team in Rio de Janeiro solved my question about the Contoso Laptop Stand the same day.
+R00959,Aug 04 2026,C0473,Contoso Air Fryer,Barcelona ,2,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R00216,2026-06-17,C0280,contoso coffee maker,  Barcelona, 4 ,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00034,Apr 09 2026,C0337,contoso smart watch,Rio de Janeiro,4/5,The support team in Rio de Janeiro solved my question about the Contoso Smart Watch the same day.
+R00269,2026/01/05,C0206,contoso smart watch,Barcelona ,5/5,"Me encanta el Contoso Smart Watch, la entrega en Barcelona fue rapidísima."
+R00756,2026-10-11,C0378,Contoso Laptop Stand,Rio de Janeiro,2,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00950,2026/06/28,C0401,CONTOSO AIR FRYER,  London,5/5,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00023,15/09/2026,C0059,CONTOSO SMART WATCH,Lisboa, 5 ,"Excelente qualidade, o Contoso Smart Watch superou as minhas expectativas."
+R00168,2026-09-14,C0047,Contoso Smart Watch,SÃO PAULO,5/5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00892,Feb 25 2026,C0444,Contoso Air Fryer,  Porto,4/5,"Me encanta el Contoso Air Fryer, la entrega en Porto fue rapidísima."
+R00514,2026/08/20,C0400,CONTOSO LAPTOP STAND,Lisboa ,4 stars,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R01110,2026/11/06,C0164,Contoso Headphones X2,  São Paulo,1,
+R00864,Apr 27 2026,C0395,Contoso Headphones X2,lisboa,4/5,The support team in Lisboa solved my question about the Contoso Headphones X2 the same day.
+R00374,2026/06/18,C0599,Contoso Headphones X2,Barcelona ,2,Shipping to Barcelona took three weeks. I almost cancelled the order.
+R00978,13/11/2026,C0069,contoso air fryer,  London,2 stars,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R00640,03/08/2026,C0419,Contoso Robot Vacuum,Rio de Janeiro,1/5,A entrega para Rio de Janeiro atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00172,2026-01-17,C0196,Contoso Air Fryer,  São Paulo,3/5,"It's okay. Does what it says, nothing more."
+R00666,Oct 19 2026,C0053,contoso robot vacuum,Rio de Janeiro,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00378,Oct 06 2026,C0153,contoso robot vacuum,  Rio de Janeiro, 5 ,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00534,2026-11-03,C0123,Contoso Robot Vacuum,Porto , 4 ,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00260,2026/01/08,C0221,Contoso Air Fryer,Porto,4 stars,Adorei o Contoso Air Fryer! Chegou a Porto em dois dias e funciona perfeitamente.
+R00789,2026-05-17,C0597,Contoso Laptop Stand,Porto,,Adorei o Contoso Laptop Stand! Chegou a Porto em dois dias e funciona perfeitamente.
+R00159,2026/10/23,C0216,CONTOSO COFFEE MAKER,  Lisboa,4,"Me encanta el Contoso Coffee Maker, la entrega en Lisboa fue rapidísima."
+R00265,Sep 12 2026,C0524,contoso robot vacuum,Porto,1 stars,O Contoso Robot Vacuum parou de funcionar depois de uma semana. Muito decepcionado.
+R00070,Mar 05 2026,C0312,CONTOSO ROBOT VACUUM,  Seattle,2/5,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00105,2026/07/15,C0465,CONTOSO SMART WATCH,Seattle ,4 stars,"Buen producto, pero el manual solo viene en inglés."
+R00060,2026/10/09,C0361,CONTOSO ROBOT VACUUM,  London,2/5,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00809,26/07/2026,C0035,Contoso Smart Watch,SEATTLE,1 stars,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R01113,23/02/2026,C0269,CONTOSO LAPTOP STAND,Bogotá, 1 ,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R01118,2026-03-17,C0266,contoso headphones x2,Lisboa ,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Headphones X2.
+R01044,2026/01/19,C0579,CONTOSO AIR FRYER,  Madrid,1,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R01067,2026-06-12,C0174,Contoso Coffee Maker,SÃO PAULO,4/5,"Me encanta el Contoso Coffee Maker, la entrega en São Paulo fue rapidísima."
+R00578,Jun 01 2026,C0297,CONTOSO LAPTOP STAND,LONDON,4,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00631,2026/05/01,C0216,Contoso Air Fryer,  Madrid,1/5,A entrega para Madrid atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00196,2026/03/13,C0240,CONTOSO HEADPHONES X2,London ,4/5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Headphones X2.
+R00338,27/02/2026,C0061,Contoso Air Fryer,Bogotá,1 stars,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R01191,2026-03-16,C0304,Contoso Headphones X2,Rio de Janeiro,1,Customer service kept me on hold for an hour. Terrible experience.
+R00591,2026/05/19,C0099,CONTOSO SMART WATCH,Barcelona ,,"It's okay. Does what it says, nothing more."
+R00682,Jun 26 2026,C0203,contoso headphones x2,London,4,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R00245,02/11/2026,C0332,CONTOSO COFFEE MAKER,seattle,2/5,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00504,2026/03/14,C0588,Contoso Smart Watch,LONDON,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Smart Watch parecido mais barato.
+R01062,2026/01/20,C0030,CONTOSO AIR FRYER,SÃO PAULO, 1 ,Shipping to São Paulo took three weeks. I almost cancelled the order.
+R00660,02/04/2026,C0403,Contoso Robot Vacuum,Lisboa,5 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00102,27/01/2026,C0432,CONTOSO SMART WATCH,Lisboa,5,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00554,2026-03-23,C0056,CONTOSO HEADPHONES X2,bogotá,1/5,Shipping to Bogotá took three weeks. I almost cancelled the order.
+R00722,2026-06-23,C0465,CONTOSO AIR FRYER,seattle,3,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R00717,08/05/2026,C0169,contoso coffee maker,rio de janeiro,1,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00766,Apr 22 2026,C0309,CONTOSO ROBOT VACUUM,  Barcelona,4,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00871,Oct 25 2026,C0540,CONTOSO ROBOT VACUUM,RIO DE JANEIRO,,Demasiado caro. Volveré a comprar en Fabrikam.
+R01116,14/01/2026,C0380,CONTOSO HEADPHONES X2,são paulo,4/5,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R00535,2026/04/05,C0302,contoso laptop stand,Seattle,4 stars,"Great value for money, the Contoso Laptop Stand is worth every cent."
+R00915,2026-09-05,C0163,CONTOSO COFFEE MAKER,porto,,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Coffee Maker parecido mais barato.
+R00934,Aug 28 2026,C0193,contoso headphones x2,Lisboa,3/5,"It's okay. Does what it says, nothing more."
+R00133,2026/08/25,C0392,CONTOSO AIR FRYER,Rio de Janeiro ,2 stars,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R00767,2026/11/04,C0398,CONTOSO ROBOT VACUUM,SÃO PAULO,1/5,O Contoso Robot Vacuum parou de funcionar depois de uma semana. Muito decepcionado.
+R00438,Jan 11 2026,C0367,CONTOSO ROBOT VACUUM,BARCELONA,1/5,Customer service kept me on hold for an hour. Terrible experience.
+R01128,2026/06/03,C0545,Contoso Smart Watch,london,2/5,Shipping to London took three weeks. I almost cancelled the order.
+R00907,Mar 29 2026,C0248,CONTOSO ROBOT VACUUM,  Seattle, 2 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Robot Vacuum parecido mais barato.
+R00477,2026-09-24,C0463,contoso robot vacuum,London, 3 ,"O Contoso Robot Vacuum é bom, mas a bateria dura menos do que o anunciado."
+R00021,04/09/2026,C0411,Contoso Headphones X2,SÃO PAULO,2 stars,   
+R00974,2026/11/10,C0118,Contoso Air Fryer,Ciudad de México,4 stars,"Me encanta el Contoso Air Fryer, la entrega en Ciudad de México fue rapidísima."
+R00596,2026-09-20,C0481,Contoso Coffee Maker,rio de janeiro,4,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00319,25/06/2026,C0548,CONTOSO AIR FRYER,  Lisboa,3/5,"The Contoso Air Fryer works fine, but the price went up a lot since last year."
+R01016,2026-03-19,C0379,CONTOSO LAPTOP STAND,  São Paulo,3 stars,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00517,2026/11/17,C0392,contoso coffee maker,  Rio de Janeiro,2 stars,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00512,Oct 31 2026,C0334,CONTOSO LAPTOP STAND,Seattle,1 stars,Shipping to Seattle took three weeks. I almost cancelled the order.
+R00545,02/10/2026,C0594,Contoso Air Fryer,Porto,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Air Fryer.
+R00288,17/03/2026,C0114,CONTOSO HEADPHONES X2,barcelona,4,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00272,Apr 29 2026,C0382,contoso headphones x2,Madrid,4,"Me encanta el Contoso Headphones X2, la entrega en Madrid fue rapidísima."
+R00644,14/05/2026,C0516,contoso headphones x2,london,4 stars,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00322,Mar 02 2026,C0055,CONTOSO SMART WATCH,Seattle ,2,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00083,2026/05/16,C0408,CONTOSO AIR FRYER,São Paulo,5/5,"Me encanta el Contoso Air Fryer, la entrega en São Paulo fue rapidísima."
+R00160,05/09/2026,C0416,contoso laptop stand,  London,2,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00025,22/07/2026,C0308,contoso headphones x2,barcelona,5,
+R01167,2026/03/06,C0315,contoso coffee maker,  Porto,4,"Producto correcto, nada especial. La entrega en Porto fue normal."
+R00531,2026/02/19,C0443,CONTOSO SMART WATCH,london,3/5,"It's okay. Does what it says, nothing more."
+R00505,Jan 15 2026,C0052,Contoso Robot Vacuum,  Bogotá,4,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00420,31/07/2026,C0189,Contoso Air Fryer,BARCELONA, 4 ,"The Contoso Air Fryer works fine, but the price went up a lot since last year."
+R00334,2026-01-02,C0092,Contoso Headphones X2,Bogotá ,1 stars,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R00571,2026-05-22,C0152,contoso smart watch,PORTO, 4 ,"Muy buena relación calidad-precio, recomiendo el Contoso Smart Watch."
+R01199,2026-02-06,C0543,contoso coffee maker,BARCELONA, 3 ,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R00946,2026-03-17,C0103,contoso smart watch,rio de janeiro,3 stars,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00737,2026-10-26,C0213,Contoso Air Fryer,BOGOTÁ,2 stars,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00279,16/08/2026,C0095,contoso coffee maker,Lisboa,4,"Me encanta el Contoso Coffee Maker, la entrega en Lisboa fue rapidísima."
+R00129,2026-03-07,C0434,CONTOSO SMART WATCH,london,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R01020,2026/04/29,C0145,Contoso Smart Watch,MADRID,3,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R01198,Oct 19 2026,C0148,CONTOSO ROBOT VACUUM,Madrid ,1/5,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Robot Vacuum parecido mais barato.
+R00621,25/09/2026,C0374,contoso robot vacuum,CIUDAD DE MÉXICO, 3 ,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00470,25/10/2026,C0142,contoso robot vacuum,São Paulo , 4 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00516,2026-10-09,C0001,CONTOSO HEADPHONES X2,Madrid ,5/5,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00223,2026/08/14,C0441,CONTOSO SMART WATCH,Seattle , 2 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00037,2026/02/05,C0322,CONTOSO LAPTOP STAND,Rio de Janeiro,2/5,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00032,25/03/2026,C0423,Contoso Air Fryer,SEATTLE,4/5,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00381,2026/04/16,C0398,contoso smart watch,  Barcelona,4,
+R01112,2026/01/31,C0408,CONTOSO ROBOT VACUUM,Lisboa,2/5,Customer service kept me on hold for an hour. Terrible experience.
+R00483,2026/08/03,C0317,CONTOSO HEADPHONES X2,  São Paulo,4/5,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00289,2026/06/04,C0140,Contoso Air Fryer,  Seattle,5 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00024,2026-10-24,C0084,contoso headphones x2,Ciudad de México ,4,"Muy buena relación calidad-precio, recomiendo el Contoso Headphones X2."
+R01140,20/04/2026,C0329,contoso laptop stand,BARCELONA,2 stars,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00585,18/10/2026,C0205,Contoso Air Fryer,  São Paulo,4/5,"Producto correcto, nada especial. La entrega en São Paulo fue normal."
+R00573,Jun 17 2026,C0543,CONTOSO ROBOT VACUUM,  Barcelona,2 stars,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00699,2026/07/15,C0094,Contoso Headphones X2,Ciudad de México,5,Adorei o Contoso Headphones X2! Chegou a Ciudad de México em dois dias e funciona perfeitamente.
+R00411,2026/06/16,C0266,Contoso Headphones X2,Ciudad de México ,3/5,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00495,2026-08-31,C0140,contoso headphones x2,BARCELONA,2 stars,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R00451,2026/04/20,C0023,CONTOSO SMART WATCH,lisboa,1,A entrega para Lisboa atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01155,2026/05/31,C0425,Contoso Coffee Maker,  Lisboa, 3 ,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00941,2026-05-03,C0545,Contoso Coffee Maker,lisboa, 4 ,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R01132,Jun 16 2026,C0427,CONTOSO HEADPHONES X2,são paulo, 3 ,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R00399,2026-08-13,C0207,CONTOSO COFFEE MAKER,São Paulo ,4/5,"Buen producto, pero el manual solo viene en inglés."
+R00346,2026-08-20,C0100,CONTOSO ROBOT VACUUM,BOGOTÁ,4,"It's okay. Does what it says, nothing more."
+R00353,2026/03/01,C0576,contoso headphones x2,São Paulo ,4,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R00119,24/02/2026,C0447,CONTOSO AIR FRYER,  Barcelona,5,"Me encanta el Contoso Air Fryer, la entrega en Barcelona fue rapidísima."
+R00116,2026-03-03,C0510,CONTOSO HEADPHONES X2,  Madrid, 2 ,A entrega para Madrid atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00738,2026/07/11,C0564,Contoso Smart Watch,CIUDAD DE MÉXICO,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00042,23/04/2026,C0531,contoso laptop stand,Lisboa,5,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00018,Feb 19 2026,C0363,contoso air fryer,  Ciudad de México,4 stars,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Air Fryer.
+R00496,2026/09/24,C0579,CONTOSO SMART WATCH,bogotá,1,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00999,2026/06/07,C0271,Contoso Laptop Stand,  Seattle,4 stars,
+R00729,24/07/2026,C0007,contoso laptop stand,Barcelona,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00771,2026-06-12,C0534,contoso air fryer,barcelona,5,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R01009,01/03/2026,C0456,CONTOSO SMART WATCH,  Rio de Janeiro,2/5,Customer service kept me on hold for an hour. Terrible experience.
+R01181,2026/05/03,C0595,CONTOSO COFFEE MAKER,Seattle ,4 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00059,2026/02/17,C0227,contoso air fryer,BOGOTÁ,1/5,Customer service kept me on hold for an hour. Terrible experience.
+R01030,Mar 07 2026,C0501,CONTOSO LAPTOP STAND,  Porto, 2 ,   
+R00784,2026-07-30,C0112,CONTOSO ROBOT VACUUM,Ciudad de México ,4/5,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00180,Mar 31 2026,C0181,Contoso Coffee Maker,  Seattle,4 stars,The support team in Seattle solved my question about the Contoso Coffee Maker the same day.
+R00816,Mar 13 2026,C0321,CONTOSO ROBOT VACUUM,madrid,4,"It's okay. Does what it says, nothing more."
+R00408,Feb 10 2026,C0007,CONTOSO SMART WATCH,São Paulo,4 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Smart Watch."
+R00703,2026-10-11,C0253,CONTOSO AIR FRYER,RIO DE JANEIRO,5/5,Adorei o Contoso Air Fryer! Chegou a Rio de Janeiro em dois dias e funciona perfeitamente.
+R00825,May 08 2026,C0469,Contoso Robot Vacuum,  Madrid,5/5,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00936,24/07/2026,C0071,contoso air fryer,  Seattle, 3 ,"O Contoso Air Fryer é bom, mas a bateria dura menos do que o anunciado."
+R00942,2026/04/23,C0508,Contoso Air Fryer,CIUDAD DE MÉXICO, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00837,Oct 09 2026,C0131,contoso smart watch,  Porto,2,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00896,13/05/2026,C0056,Contoso Air Fryer,  Ciudad de México,3/5,"O Contoso Air Fryer é bom, mas a bateria dura menos do que o anunciado."
+R00917,2026-04-13,C0357,CONTOSO HEADPHONES X2,Madrid ,2/5,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00112,16/02/2026,C0386,contoso air fryer,  Porto,4/5,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00489,May 30 2026,C0138,Contoso Coffee Maker,ciudad de méxico,3/5,"Producto correcto, nada especial. La entrega en Ciudad de México fue normal."
+R00282,2026-10-06,C0392,CONTOSO AIR FRYER,rio de janeiro,3 stars,"Buen producto, pero el manual solo viene en inglés."
+R01183,2026-07-31,C0468,contoso laptop stand,barcelona,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00780,Apr 10 2026,C0262,CONTOSO COFFEE MAKER,ciudad de méxico,3,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R00014,30/09/2026,C0132,CONTOSO COFFEE MAKER,  Porto,1,Shipping to Porto took three weeks. I almost cancelled the order.
+R00488,2026/08/22,C0037,Contoso Laptop Stand,seattle,3/5,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00232,Aug 13 2026,C0327,Contoso Air Fryer,barcelona,1,Shipping to Barcelona took three weeks. I almost cancelled the order.
+R01150,Aug 17 2026,C0409,Contoso Laptop Stand,RIO DE JANEIRO,1 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00318,13/06/2026,C0027,CONTOSO HEADPHONES X2,  Lisboa,4/5,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R01117,31/05/2026,C0132,Contoso Robot Vacuum,Madrid ,2/5,Shipping to Madrid took three weeks. I almost cancelled the order.
+R01145,Jan 11 2026,C0589,contoso smart watch,Bogotá,,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00619,2026/08/10,C0205,contoso coffee maker,  Madrid,4/5,"O Contoso Coffee Maker é bom, mas a bateria dura menos do que o anunciado."
+R00150,21/10/2026,C0543,contoso smart watch,  Barcelona,1/5,Customer service kept me on hold for an hour. Terrible experience.
+R00368,2026-10-27,C0075,contoso coffee maker,London ,4,Adorei o Contoso Coffee Maker! Chegou a London em dois dias e funciona perfeitamente.
+R00197,24/09/2026,C0424,contoso smart watch,rio de janeiro,1,A entrega para Rio de Janeiro atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00734,2026/10/02,C0153,contoso air fryer,RIO DE JANEIRO,4,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00937,2026-02-24,C0247,Contoso Robot Vacuum,  Porto, 5 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R01169,04/10/2026,C0544,Contoso Robot Vacuum,london, 5 ,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00093,Feb 28 2026,C0078,Contoso Smart Watch,BOGOTÁ,2 stars,A entrega para Bogotá atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00057,2026/09/11,C0187,contoso laptop stand,CIUDAD DE MÉXICO,1/5,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00618,2026/10/31,C0280,Contoso Headphones X2,Seattle ,4,"Me encanta el Contoso Headphones X2, la entrega en Seattle fue rapidísima."
+R00951,Aug 10 2026,C0581,contoso robot vacuum,barcelona,3,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R00575,04/04/2026,C0158,Contoso Robot Vacuum,SÃO PAULO,4,"Producto correcto, nada especial. La entrega en São Paulo fue normal."
+R00850,2026/03/08,C0047,CONTOSO COFFEE MAKER,São Paulo, 4 ,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00135,2026-08-12,C0228,contoso smart watch,bogotá,3,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00442,2026/11/10,C0331,contoso laptop stand,bogotá,3,"Producto correcto, nada especial. La entrega en Bogotá fue normal."
+R00715,2026-05-21,C0531,contoso coffee maker,  Barcelona,2/5,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00111,2026/05/20,C0348,contoso robot vacuum,Madrid, 4 ,Adorei o Contoso Robot Vacuum! Chegou a Madrid em dois dias e funciona perfeitamente.
+R00607,14/01/2026,C0392,CONTOSO COFFEE MAKER,lisboa, 5 ,"Me encanta el Contoso Coffee Maker, la entrega en Lisboa fue rapidísima."
+R01143,2026-10-13,C0545,Contoso Laptop Stand,Porto ,4,"Me encanta el Contoso Laptop Stand, la entrega en Porto fue rapidísima."
+R01086,2026-08-05,C0311,contoso air fryer,lisboa,2,Shipping to Lisboa took three weeks. I almost cancelled the order.
+R01096,2026-05-20,C0417,Contoso Air Fryer,São Paulo,4 stars,"It's okay. Does what it says, nothing more."
+R00810,Aug 26 2026,C0282,CONTOSO HEADPHONES X2,  Ciudad de México,3/5,
+R00520,01/07/2026,C0191,contoso air fryer,London ,2,Customer service kept me on hold for an hour. Terrible experience.
+R00779,Jul 16 2026,C0316,CONTOSO AIR FRYER,Ciudad de México ,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R01052,2026/08/07,C0377,CONTOSO COFFEE MAKER,  Rio de Janeiro,2/5,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00758,2026-05-09,C0140,contoso headphones x2,  Ciudad de México,4 stars,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00307,Nov 13 2026,C0040,contoso headphones x2,madrid, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R01173,20/07/2026,C0255,contoso headphones x2,Ciudad de México, 5 ,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00533,2026-09-26,C0457,contoso coffee maker,LISBOA,1/5,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R01126,Nov 03 2026,C0308,CONTOSO AIR FRYER,Rio de Janeiro,4,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00866,Apr 02 2026,C0544,contoso coffee maker,Lisboa , 3 ,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00177,03/09/2026,C0207,CONTOSO COFFEE MAKER,barcelona,2,Customer service kept me on hold for an hour. Terrible experience.
+R00781,06/08/2026,C0249,contoso smart watch,Lisboa,4/5,"Buen producto, pero el manual solo viene en inglés."
+R00360,2026/09/09,C0075,CONTOSO LAPTOP STAND,seattle,4,"It's okay. Does what it says, nothing more."
+R00775,2026/04/14,C0493,Contoso Smart Watch,madrid,4 stars,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00085,2026-06-03,C0048,contoso coffee maker,Porto,1/5,Customer service kept me on hold for an hour. Terrible experience.
+R00056,15/06/2026,C0089,contoso air fryer,  Bogotá, 2 ,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R00798,2026-10-22,C0352,contoso air fryer,  Porto,1,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R00384,2026/09/21,C0217,Contoso Air Fryer,SÃO PAULO, 4 ,The support team in São Paulo solved my question about the Contoso Air Fryer the same day.
+R00815,06/07/2026,C0434,CONTOSO COFFEE MAKER,Porto, 5 ,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00975,Aug 19 2026,C0137,CONTOSO COFFEE MAKER,São Paulo ,1,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Coffee Maker parecido mais barato.
+R01097,19/02/2026,C0231,Contoso Air Fryer,seattle, 4 ,"Buen producto, pero el manual solo viene en inglés."
+R00166,Jan 24 2026,C0053,CONTOSO LAPTOP STAND,Barcelona , 2 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R01056,2026-09-14,C0247,CONTOSO LAPTOP STAND,  Bogotá,2 stars,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00778,11/04/2026,C0195,Contoso Coffee Maker,Barcelona,5,Love the Contoso Coffee Maker. Setup took five minutes and it just works.
+R01197,Jan 15 2026,C0442,CONTOSO LAPTOP STAND,MADRID,4 stars,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00923,2026-04-30,C0395,contoso headphones x2,Bogotá , 4 ,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00826,2026-06-06,C0313,contoso smart watch,ciudad de méxico,3,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00807,2026-04-11,C0371,CONTOSO SMART WATCH,São Paulo ,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00997,2026/08/06,C0167,contoso laptop stand,  Madrid,,"Producto correcto, nada especial. La entrega en Madrid fue normal."
+R00304,2026/11/01,C0328,CONTOSO LAPTOP STAND,Ciudad de México,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R01189,23/07/2026,C0395,Contoso Smart Watch,são paulo,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Smart Watch parecido mais barato.
+R00402,22/05/2026,C0200,contoso robot vacuum,  Seattle,2,
+R00204,Feb 20 2026,C0328,Contoso Smart Watch,london,2/5,Shipping to London took three weeks. I almost cancelled the order.
+R00719,Feb 18 2026,C0593,Contoso Robot Vacuum,Rio de Janeiro,5,"Me encanta el Contoso Robot Vacuum, la entrega en Rio de Janeiro fue rapidísima."
+R00566,10/11/2026,C0083,CONTOSO COFFEE MAKER,madrid,2,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R01165,22/06/2026,C0262,contoso laptop stand,  Madrid,4,"Buen producto, pero el manual solo viene en inglés."
+R00061,02/10/2026,C0197,Contoso Laptop Stand,  Rio de Janeiro,1/5,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00528,01/11/2026,C0508,contoso coffee maker,  Barcelona, 4 ,"Me encanta el Contoso Coffee Maker, la entrega en Barcelona fue rapidísima."
+R01073,2026/02/23,C0009,Contoso Laptop Stand,  Seattle,5 stars,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00499,2026-03-31,C0384,Contoso Air Fryer,MADRID,n/a,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Air Fryer.
+R00511,2026/08/11,C0558,CONTOSO COFFEE MAKER,BARCELONA, 5 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Coffee Maker.
+R01029,Aug 03 2026,C0334,Contoso Coffee Maker,  Rio de Janeiro,5,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00072,Aug 29 2026,C0285,Contoso Smart Watch,Seattle ,4 stars,"Excelente qualidade, o Contoso Smart Watch superou as minhas expectativas."
+R01147,17/03/2026,C0316,Contoso Laptop Stand,Seattle,4,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00010,2026-11-02,C0395,contoso headphones x2,São Paulo ,4 stars,"It's okay. Does what it says, nothing more."
+R00583,Aug 01 2026,C0296,Contoso Robot Vacuum,  Porto,5 stars,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00636,2026/08/01,C0187,contoso smart watch,  Madrid,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00824,02/09/2026,C0266,Contoso Smart Watch,London , 4 ,"Producto correcto, nada especial. La entrega en London fue normal."
+R00544,Sep 13 2026,C0017,Contoso Air Fryer,ciudad de méxico,5,"Me encanta el Contoso Air Fryer, la entrega en Ciudad de México fue rapidísima."
+R00916,2026-07-06,C0223,Contoso Robot Vacuum,london, 4 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00639,15/04/2026,C0273,contoso laptop stand,  Bogotá,4 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00933,2026/02/12,C0572,Contoso Headphones X2,PORTO,2,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00141,2026/07/18,C0260,CONTOSO COFFEE MAKER,Ciudad de México,1/5,Shipping to Ciudad de México took three weeks. I almost cancelled the order.
+R01176,2026/07/15,C0116,CONTOSO LAPTOP STAND,  Barcelona,1 stars,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R00720,2026-08-15,C0309,CONTOSO LAPTOP STAND,  Porto,4,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00396,02/03/2026,C0458,CONTOSO ROBOT VACUUM,BARCELONA,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00981,2026-11-13,C0560,CONTOSO ROBOT VACUUM,London,2,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00397,Mar 24 2026,C0006,Contoso Smart Watch,LONDON,3 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00814,2026-03-04,C0132,CONTOSO COFFEE MAKER,LONDON, 2 ,Customer service kept me on hold for an hour. Terrible experience.
+R00354,2026-01-07,C0026,contoso laptop stand,LONDON,2,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00242,2026-10-21,C0275,CONTOSO ROBOT VACUUM,bogotá,3,"Producto correcto, nada especial. La entrega en Bogotá fue normal."
+R01002,Apr 05 2026,C0594,contoso headphones x2,Porto,3,"Buen producto, pero el manual solo viene en inglés."
+R00195,2026-02-21,C0458,CONTOSO COFFEE MAKER,Rio de Janeiro, 4 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Coffee Maker.
+R00754,01/08/2026,C0184,CONTOSO SMART WATCH,  Ciudad de México,3 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R01111,Feb 06 2026,C0267,CONTOSO AIR FRYER,London ,2,Shipping to London took three weeks. I almost cancelled the order.
+R00745,2026-06-06,C0512,CONTOSO COFFEE MAKER,barcelona,4/5,Love the Contoso Coffee Maker. Setup took five minutes and it just works.
+R00413,2026/02/21,C0242,CONTOSO HEADPHONES X2,  Seattle,4 stars,Love the Contoso Headphones X2. Setup took five minutes and it just works.
+R00255,03/06/2026,C0392,Contoso Coffee Maker,PORTO,,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Coffee Maker parecido mais barato.
+R00012,2026/11/17,C0520,CONTOSO SMART WATCH,LONDON, 4 ,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00126,21/01/2026,C0449,contoso smart watch,Porto ,3,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00787,31/01/2026,C0197,contoso robot vacuum,  Rio de Janeiro,4 stars,"Great value for money, the Contoso Robot Vacuum is worth every cent."
+R00046,Aug 04 2026,C0599,CONTOSO AIR FRYER,Ciudad de México,n/a,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00237,2026/03/10,C0121,Contoso Headphones X2,madrid,3,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R00356,2026/05/02,C0049,contoso robot vacuum,  London,5 stars,The support team in London solved my question about the Contoso Robot Vacuum the same day.
+R01146,2026/04/25,C0546,contoso smart watch,CIUDAD DE MÉXICO,5,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R00929,2026/02/23,C0447,Contoso Headphones X2,LISBOA,4,Adorei o Contoso Headphones X2! Chegou a Lisboa em dois dias e funciona perfeitamente.
+R01025,06/05/2026,C0386,Contoso Laptop Stand,LISBOA,3/5,"Buen producto, pero el manual solo viene en inglés."
+R00401,27/07/2026,C0531,Contoso Air Fryer,Barcelona,4,"It's okay. Does what it says, nothing more."
+R00460,2026-06-26,C0313,Contoso Smart Watch,barcelona,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00526,2026/03/09,C0282,contoso robot vacuum,Porto,2,O Contoso Robot Vacuum parou de funcionar depois de uma semana. Muito decepcionado.
+R00052,2026/03/25,C0111,CONTOSO SMART WATCH,Barcelona,4/5,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00043,Aug 15 2026,C0562,contoso air fryer,SÃO PAULO,2 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00881,10/10/2026,C0034,Contoso Robot Vacuum,lisboa,1,A entrega para Lisboa atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00560,23/10/2026,C0089,contoso smart watch,Seattle ,4 stars,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00345,2026/08/22,C0373,Contoso Laptop Stand,MADRID,3 stars,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00115,24/01/2026,C0405,CONTOSO ROBOT VACUUM,Bogotá,4,"O Contoso Robot Vacuum é bom, mas a bateria dura menos do que o anunciado."
+R00656,Feb 16 2026,C0378,CONTOSO SMART WATCH,SEATTLE,4 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00579,2026-03-13,C0316,Contoso Smart Watch,  Porto,1,Shipping to Porto took three weeks. I almost cancelled the order.
+R01069,13/04/2026,C0303,contoso air fryer,  Rio de Janeiro,5/5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Air Fryer.
+R00642,2026-02-07,C0571,Contoso Laptop Stand,Ciudad de México,4/5,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00040,2026/05/26,C0096,Contoso Laptop Stand,são paulo, 3 ,"It's okay. Does what it says, nothing more."
+R00519,Mar 12 2026,C0467,CONTOSO AIR FRYER,Ciudad de México ,4 stars,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00550,Jan 09 2026,C0083,Contoso Laptop Stand,Seattle, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R01088,2026/10/30,C0203,CONTOSO COFFEE MAKER,São Paulo ,5 stars,Adorei o Contoso Coffee Maker! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00889,14/11/2026,C0452,contoso smart watch,Madrid ,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R01168,14/03/2026,C0018,Contoso Robot Vacuum,são paulo,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00899,19/08/2026,C0461,CONTOSO LAPTOP STAND,Ciudad de México ,1,
+R00984,2026-01-22,C0037,contoso robot vacuum,Bogotá , 5 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00316,2026-10-27,C0008,CONTOSO SMART WATCH,london,4,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00122,Aug 26 2026,C0579,CONTOSO LAPTOP STAND,Porto ,5/5,"Great value for money, the Contoso Laptop Stand is worth every cent."
+R00723,21/10/2026,C0522,contoso robot vacuum,porto,3 stars,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00303,Mar 03 2026,C0178,Contoso Robot Vacuum,SEATTLE, 3 ,"O Contoso Robot Vacuum é bom, mas a bateria dura menos do que o anunciado."
+R00241,2026/04/23,C0034,contoso headphones x2,PORTO,3,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00290,29/10/2026,C0388,contoso robot vacuum,seattle,,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00152,04/03/2026,C0076,contoso robot vacuum,MADRID,1 stars,Shipping to Madrid took three weeks. I almost cancelled the order.
+R00918,09/05/2026,C0203,CONTOSO AIR FRYER,london,1 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00955,29/05/2026,C0033,contoso headphones x2,rio de janeiro, 1 ,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00375,07/05/2026,C0447,contoso air fryer,são paulo, 5 ,Adorei o Contoso Air Fryer! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00403,2026-06-24,C0526,contoso coffee maker,London ,5,"Me encanta el Contoso Coffee Maker, la entrega en London fue rapidísima."
+R00635,Jun 13 2026,C0490,CONTOSO LAPTOP STAND,SÃO PAULO,4/5,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00748,17/02/2026,C0107,CONTOSO ROBOT VACUUM,Bogotá , 4 ,
+R00961,Aug 25 2026,C0056,Contoso Air Fryer,São Paulo,1/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00966,2026-11-12,C0443,Contoso Robot Vacuum,Madrid, 4 ,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R01119,2026/10/28,C0536,contoso headphones x2,  Barcelona,3 stars,"Buen producto, pero el manual solo viene en inglés."
+R00861,2026/02/12,C0147,CONTOSO LAPTOP STAND,Lisboa ,,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00337,2026/02/17,C0351,Contoso Smart Watch,Bogotá,4 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00421,2026-07-23,C0098,Contoso Laptop Stand,  Porto,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00294,Feb 21 2026,C0592,CONTOSO AIR FRYER,BARCELONA, 4 ,"Producto correcto, nada especial. La entrega en Barcelona fue normal."
+R00218,2026-07-04,C0094,Contoso Laptop Stand,são paulo,2 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00551,06/03/2026,C0147,CONTOSO ROBOT VACUUM,madrid,2,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00854,08/05/2026,C0548,Contoso Smart Watch,São Paulo,1/5,O Contoso Smart Watch parou de funcionar depois de uma semana. Muito decepcionado.
+R00230,Jul 11 2026,C0475,CONTOSO LAPTOP STAND,Seattle ,5,The support team in Seattle solved my question about the Contoso Laptop Stand the same day.
+R00145,Jul 08 2026,C0410,CONTOSO LAPTOP STAND,  Barcelona,1 stars,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R01158,2026-03-22,C0016,contoso air fryer,SEATTLE,3,"O Contoso Air Fryer é bom, mas a bateria dura menos do que o anunciado."
+R00841,07/04/2026,C0235,Contoso Coffee Maker,LONDON,3 stars,
+R00161,24/06/2026,C0321,CONTOSO AIR FRYER,bogotá,1/5,Customer service kept me on hold for an hour. Terrible experience.
+R00084,2026-10-05,C0071,Contoso Air Fryer,barcelona, 4 ,"Buen producto, pero el manual solo viene en inglés."
+R00487,2026-02-14,C0112,contoso robot vacuum,SEATTLE, 2 ,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00546,05/05/2026,C0015,Contoso Coffee Maker,Bogotá,3/5,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00680,19/01/2026,C0589,Contoso Headphones X2,Ciudad de México ,5/5,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00305,Jan 07 2026,C0116,contoso smart watch,MADRID, 4 ,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00155,2026-07-29,C0129,contoso air fryer,Bogotá,4 stars,"O Contoso Air Fryer é bom, mas a bateria dura menos do que o anunciado."
+R00506,2026/11/12,C0320,contoso laptop stand,SEATTLE,4,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00398,2026-02-10,C0394,contoso coffee maker,Madrid ,5,The support team in Madrid solved my question about the Contoso Coffee Maker the same day.
+R01184,2026/08/23,C0165,Contoso Smart Watch,Bogotá ,5,"Excelente qualidade, o Contoso Smart Watch superou as minhas expectativas."
+R00687,Jul 04 2026,C0101,Contoso Headphones X2,  Porto,1 stars,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R00686,2026/06/29,C0292,CONTOSO LAPTOP STAND,Seattle , 3 ,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00557,Feb 07 2026,C0600,contoso air fryer,Rio de Janeiro,1 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00348,23/08/2026,C0347,Contoso Headphones X2,  Porto,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R01124,16/02/2026,C0066,Contoso Coffee Maker,Seattle ,2/5,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00418,26/08/2026,C0172,CONTOSO COFFEE MAKER,ciudad de méxico,4 stars,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R01121,Jul 02 2026,C0471,CONTOSO LAPTOP STAND,Porto,3,"Buen producto, pero el manual solo viene en inglés."
+R00347,2026-02-24,C0169,contoso smart watch,LONDON,4 stars,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00239,28/05/2026,C0192,contoso headphones x2,  London,5,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00326,2026-07-11,C0330,CONTOSO AIR FRYER,LISBOA,4,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00905,Jun 29 2026,C0423,CONTOSO COFFEE MAKER,  Rio de Janeiro,1,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00972,2026/06/15,C0599,CONTOSO ROBOT VACUUM,  London,1,O Contoso Robot Vacuum parou de funcionar depois de uma semana. Muito decepcionado.
+R00842,2026-02-16,C0390,contoso air fryer,Lisboa ,3/5,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R00453,19/10/2026,C0080,CONTOSO SMART WATCH,madrid,5 stars,"Me encanta el Contoso Smart Watch, la entrega en Madrid fue rapidísima."
+R01196,2026-10-14,C0356,contoso headphones x2,LISBOA,4,"Producto correcto, nada especial. La entrega en Lisboa fue normal."
+R00164,2026-09-12,C0093,contoso robot vacuum,Bogotá ,2 stars,Shipping to Bogotá took three weeks. I almost cancelled the order.
+R00576,05/04/2026,C0576,CONTOSO HEADPHONES X2,Bogotá,2/5,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00886,03/05/2026,C0077,Contoso Air Fryer,Lisboa ,n/a,"It's okay. Does what it says, nothing more."
+R00721,Feb 19 2026,C0239,CONTOSO COFFEE MAKER,Madrid ,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R00225,16/10/2026,C0559,Contoso Smart Watch,Ciudad de México ,1,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R00569,2026-05-22,C0065,contoso smart watch,barcelona,2 stars,O Contoso Smart Watch parou de funcionar depois de uma semana. Muito decepcionado.
+R00592,24/06/2026,C0105,Contoso Smart Watch,BARCELONA,2,Shipping to Barcelona took three weeks. I almost cancelled the order.
+R00273,11/08/2026,C0243,contoso air fryer,porto,3/5,"The Contoso Air Fryer works fine, but the price went up a lot since last year."
+R00108,2026/10/28,C0126,contoso laptop stand,barcelona,4 stars,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00827,2026/02/13,C0568,contoso headphones x2,Porto,4 stars,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00565,Nov 17 2026,C0002,CONTOSO HEADPHONES X2,Ciudad de México,5 stars,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R01090,2026/05/31,C0428,Contoso Coffee Maker,  London,1/5,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00063,Mar 06 2026,C0106,Contoso Coffee Maker,Lisboa ,4/5,"Producto correcto, nada especial. La entrega en Lisboa fue normal."
+R00524,2026/05/31,C0172,Contoso Robot Vacuum,Barcelona ,2/5,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00893,2026/02/28,C0466,Contoso Robot Vacuum,Bogotá , 5 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00379,2026/07/23,C0515,Contoso Smart Watch,SÃO PAULO,1,Customer service kept me on hold for an hour. Terrible experience.
+R00908,19/07/2026,C0413,contoso coffee maker,Seattle , 1 ,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00400,2026/01/19,C0245,CONTOSO ROBOT VACUUM,London, 4 ,The support team in London solved my question about the Contoso Robot Vacuum the same day.
+R00940,Sep 23 2026,C0112,CONTOSO HEADPHONES X2,Seattle, 2 ,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00274,20/05/2026,C0077,Contoso Laptop Stand,BARCELONA,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00822,2026-07-13,C0127,Contoso Coffee Maker,Porto ,1/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00341,2026-03-18,C0012,CONTOSO HEADPHONES X2,BOGOTÁ,2,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00380,17/10/2026,C0496,contoso headphones x2,Bogotá, 4 ,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00684,2026/05/04,C0433,CONTOSO COFFEE MAKER,Lisboa,4,"Producto correcto, nada especial. La entrega en Lisboa fue normal."
+R00894,Nov 04 2026,C0064,contoso headphones x2,  Barcelona,3 stars,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00586,Oct 14 2026,C0230,Contoso Smart Watch,Seattle, 2 ,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00849,Mar 02 2026,C0070,contoso robot vacuum,  Barcelona,2,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R01085,Feb 21 2026,C0013,Contoso Coffee Maker,bogotá, 5 ,"Me encanta el Contoso Coffee Maker, la entrega en Bogotá fue rapidísima."
+R01105,2026/01/02,C0476,CONTOSO HEADPHONES X2,SÃO PAULO,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R00875,18/03/2026,C0482,CONTOSO HEADPHONES X2,PORTO,5,Adorei o Contoso Headphones X2! Chegou a Porto em dois dias e funciona perfeitamente.
+R00657,Mar 21 2026,C0540,CONTOSO ROBOT VACUUM,Barcelona ,1,Customer service kept me on hold for an hour. Terrible experience.
+R01185,2026/06/20,C0552,CONTOSO SMART WATCH,SÃO PAULO,1/5,Shipping to São Paulo took three weeks. I almost cancelled the order.
+R01087,2026/06/21,C0115,Contoso Air Fryer,  London,2,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R00820,Jun 11 2026,C0389,Contoso Robot Vacuum,São Paulo , 1 ,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00564,06/06/2026,C0471,CONTOSO LAPTOP STAND,Porto ,5,Adorei o Contoso Laptop Stand! Chegou a Porto em dois dias e funciona perfeitamente.
+R01095,Apr 21 2026,C0282,CONTOSO HEADPHONES X2,LISBOA,2/5,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00284,2026-03-23,C0254,CONTOSO AIR FRYER,LONDON,1/5,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R00249,Feb 02 2026,C0224,contoso coffee maker,BOGOTÁ,4 stars,"Buen producto, pero el manual solo viene en inglés."
+R00485,Aug 21 2026,C0453,Contoso Headphones X2,Seattle ,4,
+R01081,Aug 06 2026,C0547,Contoso Headphones X2,ciudad de méxico,2 stars,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R01017,2026/04/29,C0506,contoso laptop stand,Seattle,1,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R00254,Mar 03 2026,C0136,contoso air fryer,Lisboa, 5 ,Adorei o Contoso Air Fryer! Chegou a Lisboa em dois dias e funciona perfeitamente.
+R00882,2026-06-11,C0317,Contoso Robot Vacuum,bogotá,4/5,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00868,13/06/2026,C0400,contoso coffee maker,  Lisboa,4,Love the Contoso Coffee Maker. Setup took five minutes and it just works.
+R00918,09/05/2026,C0203,CONTOSO AIR FRYER,london,1 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00662,Jan 03 2026,C0120,Contoso Smart Watch,PORTO,1 stars,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00634,2026/04/13,C0322,CONTOSO AIR FRYER,São Paulo,5,Adorei o Contoso Air Fryer! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00440,2026/08/19,C0270,CONTOSO ROBOT VACUUM,são paulo,4 stars,
+R00441,14/11/2026,C0329,CONTOSO LAPTOP STAND,São Paulo,5,Adorei o Contoso Laptop Stand! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00525,2026-10-21,C0299,CONTOSO COFFEE MAKER,Bogotá ,3,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R00786,11/07/2026,C0138,Contoso Laptop Stand,  Ciudad de México, 4 ,"Great value for money, the Contoso Laptop Stand is worth every cent."
+R00074,2026/02/15,C0259,contoso air fryer,London,5 stars,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00178,26/01/2026,C0239,Contoso Robot Vacuum,Seattle,4 stars,The support team in Seattle solved my question about the Contoso Robot Vacuum the same day.
+R00006,2026/04/18,C0074,CONTOSO SMART WATCH,SÃO PAULO,2,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R00718,09/05/2026,C0111,contoso air fryer,CIUDAD DE MÉXICO,5/5,Adorei o Contoso Air Fryer! Chegou a Ciudad de México em dois dias e funciona perfeitamente.
+R00454,Jan 20 2026,C0081,Contoso Laptop Stand,seattle,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R01114,2026-05-16,C0338,CONTOSO HEADPHONES X2,Rio de Janeiro,1 stars,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R01200,2026/03/03,C0092,Contoso Headphones X2,  São Paulo,5,Adorei o Contoso Headphones X2! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00410,21/07/2026,C0469,Contoso Air Fryer,London ,,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00513,Jun 17 2026,C0063,Contoso Coffee Maker,SEATTLE, 5 ,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00191,Feb 05 2026,C0033,contoso laptop stand,  Porto, 3 ,"Producto correcto, nada especial. La entrega en Porto fue normal."
+R00909,14/05/2026,C0331,Contoso Headphones X2,London,5,
+R00858,05/04/2026,C0194,CONTOSO COFFEE MAKER,  Bogotá,,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00130,26/04/2026,C0159,Contoso Headphones X2,barcelona,1,Shipping to Barcelona took three weeks. I almost cancelled the order.
+R00342,2026/05/04,C0285,Contoso Headphones X2,Porto , 2 ,Shipping to Porto took three weeks. I almost cancelled the order.
+R00291,2026/04/04,C0227,CONTOSO ROBOT VACUUM,Ciudad de México ,3,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00422,13/11/2026,C0087,CONTOSO ROBOT VACUUM,  Porto,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00696,2026-10-15,C0573,Contoso Headphones X2,LISBOA,4,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R01172,Jan 31 2026,C0144,Contoso Laptop Stand,  Seattle, 3 ,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00613,2026/08/08,C0366,contoso laptop stand,barcelona,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00762,2026-04-13,C0017,contoso headphones x2,Rio de Janeiro,1,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00163,08/05/2026,C0336,CONTOSO SMART WATCH,ciudad de méxico, 4 ,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00220,Jul 31 2026,C0087,CONTOSO SMART WATCH,Ciudad de México , 5 ,Adorei o Contoso Smart Watch! Chegou a Ciudad de México em dois dias e funciona perfeitamente.
+R01005,2026/08/29,C0032,Contoso Smart Watch,barcelona,2,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00818,2026/02/08,C0267,contoso smart watch,SÃO PAULO,4 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R01061,2026/05/10,C0059,CONTOSO LAPTOP STAND,Bogotá,1 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R01078,Mar 26 2026,C0001,CONTOSO HEADPHONES X2,BARCELONA, 2 ,Customer service kept me on hold for an hour. Terrible experience.
+R00373,2026/06/19,C0132,CONTOSO COFFEE MAKER,RIO DE JANEIRO,4,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R00968,Aug 02 2026,C0152,Contoso Air Fryer,ciudad de méxico,5 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R01141,2026-03-13,C0421,contoso laptop stand,  Madrid,1 stars,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R00198,Oct 12 2026,C0049,contoso laptop stand,  São Paulo,4,"Buen producto, pero el manual solo viene en inglés."
+R00104,Feb 25 2026,C0455,Contoso Coffee Maker,Bogotá,2/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R01027,2026/08/03,C0390,CONTOSO ROBOT VACUUM,Rio de Janeiro , 4 ,"Great value for money, the Contoso Robot Vacuum is worth every cent."
+R00229,2026-02-24,C0101,contoso laptop stand,CIUDAD DE MÉXICO,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R01157,2026/01/14,C0030,contoso smart watch,Seattle, 1 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Smart Watch parecido mais barato.
+R00904,2026-08-16,C0297,contoso air fryer,SEATTLE, 3 ,"Producto correcto, nada especial. La entrega en Seattle fue normal."
+R00817,07/04/2026,C0307,Contoso Coffee Maker,LISBOA,4,The support team in Lisboa solved my question about the Contoso Coffee Maker the same day.
+R00677,May 06 2026,C0350,contoso headphones x2,Bogotá , 1 ,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00213,Oct 18 2026,C0278,Contoso Robot Vacuum,Lisboa,4/5,The support team in Lisboa solved my question about the Contoso Robot Vacuum the same day.
+R00117,Feb 06 2026,C0044,contoso headphones x2,London,4 stars,"Producto correcto, nada especial. La entrega en London fue normal."
+R00678,Mar 19 2026,C0234,Contoso Air Fryer,  Barcelona,3 stars,"Buen producto, pero el manual solo viene en inglés."
+R00048,2026-11-15,C0404,CONTOSO AIR FRYER,São Paulo ,1,Customer service kept me on hold for an hour. Terrible experience.
+R00954,2026/06/29,C0515,CONTOSO COFFEE MAKER,Lisboa , 1 ,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00671,15/11/2026,C0290,CONTOSO LAPTOP STAND,Barcelona,1 stars,Shipping to Barcelona took three weeks. I almost cancelled the order.
+R00029,2026/01/02,C0134,CONTOSO COFFEE MAKER,ciudad de méxico, 1 ,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R01175,Apr 29 2026,C0306,Contoso Robot Vacuum,Porto ,4,"Buen producto, pero el manual solo viene en inglés."
+R00982,2026/08/04,C0206,contoso smart watch,Lisboa, 5 ,"Excelente qualidade, o Contoso Smart Watch superou as minhas expectativas."
+R00712,04/01/2026,C0406,Contoso Coffee Maker,madrid,1,Shipping to Madrid took three weeks. I almost cancelled the order.
+R00049,2026/07/14,C0217,contoso air fryer,são paulo,5/5,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00181,2026-10-18,C0344,contoso smart watch,  Lisboa,5,Adorei o Contoso Smart Watch! Chegou a Lisboa em dois dias e funciona perfeitamente.
+R00189,Feb 16 2026,C0057,contoso coffee maker,RIO DE JANEIRO,4,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R00134,2026/09/04,C0568,Contoso Robot Vacuum,São Paulo ,1,O Contoso Robot Vacuum parou de funcionar depois de uma semana. Muito decepcionado.
+R00602,16/08/2026,C0568,contoso smart watch,bogotá,4 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00238,Oct 22 2026,C0434,Contoso Robot Vacuum,  Ciudad de México,1,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00676,Aug 15 2026,C0102,Contoso Headphones X2,barcelona,5/5,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R01194,Feb 19 2026,C0549,contoso headphones x2,Barcelona,4,The support team in Barcelona solved my question about the Contoso Headphones X2 the same day.
+R00039,2026/08/09,C0477,contoso coffee maker,  Madrid, 1 ,A entrega para Madrid atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01120,2026-01-08,C0351,Contoso Air Fryer,são paulo, 2 ,Shipping to São Paulo took three weeks. I almost cancelled the order.
+R00140,2026/02/13,C0070,CONTOSO HEADPHONES X2,Seattle ,1,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00139,2026-09-13,C0528,CONTOSO ROBOT VACUUM,BOGOTÁ,n/a,"Me encanta el Contoso Robot Vacuum, la entrega en Bogotá fue rapidísima."
+R01159,2026-03-10,C0319,contoso air fryer,  Bogotá,2/5,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R00856,2026-10-03,C0392,CONTOSO SMART WATCH,são paulo,1,O Contoso Smart Watch parou de funcionar depois de uma semana. Muito decepcionado.
+R00532,04/05/2026,C0533,contoso smart watch,SEATTLE,2/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00211,24/08/2026,C0232,contoso air fryer,Porto,2,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R00256,Mar 19 2026,C0454,Contoso Headphones X2,Bogotá,1,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R01010,06/11/2026,C0460,contoso coffee maker,BARCELONA,4,"Buen producto, pero el manual solo viene en inglés."
+R00412,Sep 13 2026,C0216,contoso robot vacuum,barcelona,1/5,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00689,Aug 14 2026,C0427,Contoso Smart Watch,SEATTLE,2,Shipping to Seattle took three weeks. I almost cancelled the order.
+R00695,Apr 30 2026,C0348,CONTOSO ROBOT VACUUM,Seattle,2 stars,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00146,Feb 12 2026,C0081,contoso laptop stand,Bogotá , 2 ,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00580,26/10/2026,C0285,Contoso Coffee Maker,Barcelona,4,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R00800,Jun 10 2026,C0591,CONTOSO COFFEE MAKER,Seattle,1/5,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R01057,2026-09-29,C0220,Contoso Smart Watch,madrid, 4 ,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00263,08/06/2026,C0123,Contoso Air Fryer,PORTO,1,Customer service kept me on hold for an hour. Terrible experience.
+R01089,2026-07-07,C0379,contoso coffee maker,  Porto,2/5,Shipping to Porto took three weeks. I almost cancelled the order.
+R00323,2026/09/29,C0424,Contoso Headphones X2,LONDON, 5 ,"Muy buena relación calidad-precio, recomiendo el Contoso Headphones X2."
+R01151,25/03/2026,C0124,contoso headphones x2,London ,3/5,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00038,Apr 09 2026,C0389,CONTOSO SMART WATCH,CIUDAD DE MÉXICO,1,A entrega para Ciudad de México atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00763,27/03/2026,C0046,contoso laptop stand,Porto ,4,The support team in Porto solved my question about the Contoso Laptop Stand the same day.
+R00419,2026/04/27,C0325,CONTOSO COFFEE MAKER,porto,5/5,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00707,2026/04/18,C0351,CONTOSO HEADPHONES X2,london,2 stars,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00919,Sep 07 2026,C0457,contoso robot vacuum,Madrid ,4/5,"Great value for money, the Contoso Robot Vacuum is worth every cent."
+R01092,13/11/2026,C0537,CONTOSO AIR FRYER,  Madrid,2,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R01064,2026-09-22,C0413,contoso smart watch,Barcelona,5,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00099,2026-04-08,C0466,Contoso Smart Watch,LISBOA,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R00873,2026-04-25,C0142,Contoso Robot Vacuum,CIUDAD DE MÉXICO,4 stars,The support team in Ciudad de México solved my question about the Contoso Robot Vacuum the same day.
+R00840,2026-05-24,C0270,CONTOSO HEADPHONES X2,LONDON,4 stars,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00173,01/02/2026,C0532,Contoso Headphones X2,Ciudad de México ,4/5,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R01170,Oct 04 2026,C0208,contoso laptop stand,Seattle,4 stars,The support team in Seattle solved my question about the Contoso Laptop Stand the same day.
+R00335,Apr 29 2026,C0304,contoso robot vacuum,  Porto,5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00692,15/03/2026,C0432,Contoso Smart Watch,madrid,1/5,Shipping to Madrid took three weeks. I almost cancelled the order.
+R00020,2026-08-15,C0052,CONTOSO SMART WATCH,Bogotá ,4,The support team in Bogotá solved my question about the Contoso Smart Watch the same day.
+R00698,2026/02/13,C0412,CONTOSO HEADPHONES X2,Rio de Janeiro,n/a,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00663,2026/11/13,C0405,contoso laptop stand,Seattle, 2 ,Shipping to Seattle took three weeks. I almost cancelled the order.
+R00344,2026-07-31,C0571,CONTOSO LAPTOP STAND,Lisboa,5,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00443,2026-04-14,C0498,Contoso Coffee Maker,São Paulo,4,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00891,Apr 25 2026,C0474,CONTOSO HEADPHONES X2,Seattle,1/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00857,Oct 25 2026,C0160,contoso headphones x2,BARCELONA,1 stars,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00056,15/06/2026,C0089,contoso air fryer,  Bogotá, 2 ,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R00200,18/07/2026,C0262,Contoso Robot Vacuum,ciudad de méxico,1,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00190,Jan 12 2026,C0261,Contoso Robot Vacuum,BOGOTÁ,4,"It's okay. Does what it says, nothing more."
+R00996,Jun 24 2026,C0438,CONTOSO SMART WATCH,Seattle,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00035,2026/03/01,C0183,CONTOSO LAPTOP STAND,london,1,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R01187,2026/03/28,C0017,Contoso Smart Watch,BOGOTÁ,1,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R00013,2026-09-08,C0115,contoso robot vacuum,lisboa, 4 ,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R00201,May 18 2026,C0041,Contoso Coffee Maker,LONDON,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Coffee Maker.
+R00852,2026-10-31,C0526,contoso headphones x2,Lisboa ,4,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00865,26/02/2026,C0105,contoso air fryer,porto,1,Shipping to Porto took three weeks. I almost cancelled the order.
+R00382,15/05/2026,C0386,CONTOSO LAPTOP STAND,  London,4/5,"Buen producto, pero el manual solo viene en inglés."
+R00930,2026-05-13,C0114,Contoso Smart Watch,london,4,Adorei o Contoso Smart Watch! Chegou a London em dois dias e funciona perfeitamente.
+R01059,2026/07/15,C0184,CONTOSO SMART WATCH,Ciudad de México, 4 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00808,2026-01-29,C0365,contoso headphones x2,CIUDAD DE MÉXICO,1,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00673,2026-03-31,C0066,contoso smart watch,  Barcelona,3,"It's okay. Does what it says, nothing more."
+R00593,Aug 02 2026,C0079,Contoso Robot Vacuum,SEATTLE,3,"O Contoso Robot Vacuum é bom, mas a bateria dura menos do que o anunciado."
+R00439,08/04/2026,C0557,contoso air fryer,london,2 stars,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00147,Jun 06 2026,C0437,Contoso Coffee Maker,  Barcelona,4/5,"It's okay. Does what it says, nothing more."
+R00853,29/03/2026,C0047,CONTOSO SMART WATCH,MADRID,3/5,
+R00668,2026/08/05,C0567,Contoso Air Fryer,rio de janeiro,4 stars,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00845,May 10 2026,C0373,contoso robot vacuum,porto,,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00658,03/06/2026,C0536,contoso air fryer,madrid,4,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R01030,Mar 07 2026,C0501,CONTOSO LAPTOP STAND,  Porto, 2 ,   
+R01190,08/10/2026,C0281,Contoso Headphones X2,  Bogotá, 4 ,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00466,Apr 12 2026,C0575,CONTOSO ROBOT VACUUM,London,4,"Me encanta el Contoso Robot Vacuum, la entrega en London fue rapidísima."
+R00339,2026-07-03,C0134,contoso robot vacuum,  Bogotá,5,"Great value for money, the Contoso Robot Vacuum is worth every cent."
+R00901,Sep 13 2026,C0424,contoso smart watch,madrid,3/5,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00309,2026-11-06,C0193,contoso air fryer,BARCELONA,2 stars,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00945,2026-08-31,C0501,Contoso Headphones X2,  Lisboa,,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R00328,11/08/2026,C0351,contoso smart watch,madrid, 2 ,Customer service kept me on hold for an hour. Terrible experience.
+R00538,2026/08/15,C0106,Contoso Headphones X2,Seattle,3,"Buen producto, pero el manual solo viene en inglés."
+R00746,2026-10-28,C0582,Contoso Air Fryer,LONDON, 2 ,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00416,2026/07/04,C0353,Contoso Air Fryer,  Barcelona,2,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00688,2026/02/09,C0539,contoso headphones x2,Bogotá ,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Headphones X2.
+R00943,Apr 05 2026,C0313,CONTOSO ROBOT VACUUM,MADRID, 4 ,Adorei o Contoso Robot Vacuum! Chegou a Madrid em dois dias e funciona perfeitamente.
+R00860,2026-11-05,C0387,contoso coffee maker,London,4,Love the Contoso Coffee Maker. Setup took five minutes and it just works.
+R00100,05/02/2026,C0222,Contoso Smart Watch,rio de janeiro, 4 ,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R00468,2026-07-18,C0569,contoso smart watch,LISBOA, 4 ,"Buen producto, pero el manual solo viene en inglés."
+R00742,21/05/2026,C0142,CONTOSO LAPTOP STAND,Barcelona ,2/5,   
+R00977,2026-07-28,C0349,Contoso Coffee Maker,São Paulo ,5 stars,Adorei o Contoso Coffee Maker! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00562,2026-01-23,C0482,CONTOSO HEADPHONES X2,Seattle ,5,Adorei o Contoso Headphones X2! Chegou a Seattle em dois dias e funciona perfeitamente.
+R00869,15/06/2026,C0187,contoso laptop stand,madrid,4/5,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00016,29/10/2026,C0008,Contoso Smart Watch,Lisboa, 3 ,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00107,11/07/2026,C0486,Contoso Air Fryer,Barcelona,4,"It's okay. Does what it says, nothing more."
+R00647,2026-03-18,C0236,Contoso Laptop Stand,Bogotá,4 stars,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00175,2026/06/02,C0213,CONTOSO SMART WATCH,  London,1/5,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00423,2026-01-15,C0366,contoso air fryer,  São Paulo,4 stars,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00548,22/10/2026,C0330,Contoso Smart Watch,Ciudad de México,1,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Smart Watch parecido mais barato.
+R00835,Aug 13 2026,C0166,Contoso Headphones X2,london,1 stars,
+R00444,2026/01/26,C0227,CONTOSO LAPTOP STAND,Bogotá,4,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00830,Aug 05 2026,C0389,Contoso Headphones X2,london,1,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R01024,2026-06-11,C0444,Contoso Air Fryer,London ,3/5,"It's okay. Does what it says, nothing more."
+R00067,22/03/2026,C0178,CONTOSO HEADPHONES X2,Rio de Janeiro, 1 ,   
+R00863,2026-01-11,C0106,CONTOSO COFFEE MAKER,london,1,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00333,15/05/2026,C0367,CONTOSO AIR FRYER,  Rio de Janeiro,3/5,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R00087,May 11 2026,C0262,CONTOSO ROBOT VACUUM,São Paulo,5 stars,The support team in São Paulo solved my question about the Contoso Robot Vacuum the same day.
+R01008,2026/06/12,C0200,CONTOSO LAPTOP STAND,london, 4 ,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00212,2026-03-29,C0512,contoso robot vacuum,bogotá,4,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00320,Feb 19 2026,C0132,CONTOSO LAPTOP STAND,london,5,"Great value for money, the Contoso Laptop Stand is worth every cent."
+R01177,2026-09-25,C0091,CONTOSO LAPTOP STAND,Bogotá ,1,A entrega para Bogotá atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00783,23/09/2026,C0434,Contoso Air Fryer,  Ciudad de México,3/5,"The Contoso Air Fryer works fine, but the price went up a lot since last year."
+R00492,2026-03-02,C0477,CONTOSO HEADPHONES X2,Madrid, 4 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Headphones X2.
+R00967,Sep 01 2026,C0297,contoso headphones x2,São Paulo,3,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R00884,2026-10-28,C0298,Contoso Coffee Maker,SEATTLE,2 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00741,22/05/2026,C0101,Contoso Robot Vacuum,London,3/5,
+R00103,15/09/2026,C0045,CONTOSO ROBOT VACUUM,Seattle ,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00062,2026/04/10,C0233,contoso robot vacuum,SEATTLE,1/5,
+R01026,2026-04-12,C0529,CONTOSO HEADPHONES X2,BOGOTÁ,1,A entrega para Bogotá atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00515,2026/08/11,C0092,CONTOSO SMART WATCH,Madrid,4,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00963,Oct 15 2026,C0140,Contoso Coffee Maker,RIO DE JANEIRO,3/5,"O Contoso Coffee Maker é bom, mas a bateria dura menos do que o anunciado."
+R00542,2026-04-01,C0394,CONTOSO COFFEE MAKER,BOGOTÁ,1/5,A entrega para Bogotá atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01014,13/10/2026,C0301,Contoso Air Fryer,barcelona,5/5,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R01135,Aug 07 2026,C0334,CONTOSO SMART WATCH,Barcelona , 5 ,Adorei o Contoso Smart Watch! Chegou a Barcelona em dois dias e funciona perfeitamente.
+R00199,Oct 03 2026,C0247,Contoso Headphones X2,madrid, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00527,09/07/2026,C0268,CONTOSO LAPTOP STAND,SÃO PAULO,4 stars,"It's okay. Does what it says, nothing more."
+R00098,Aug 16 2026,C0242,contoso smart watch,Lisboa,1/5,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R00436,Oct 25 2026,C0159,contoso air fryer,Rio de Janeiro, 4 ,Adorei o Contoso Air Fryer! Chegou a Rio de Janeiro em dois dias e funciona perfeitamente.
+R00979,Mar 02 2026,C0237,Contoso Headphones X2,London ,1,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00667,Jan 19 2026,C0410,contoso air fryer,Bogotá ,4,"The Contoso Air Fryer works fine, but the price went up a lot since last year."
+R00508,2026/04/04,C0333,contoso robot vacuum,  Madrid,2,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00452,2026/08/24,C0160,Contoso Robot Vacuum,são paulo,4/5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00250,Oct 17 2026,C0352,CONTOSO SMART WATCH,London,3,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00293,2026-01-01,C0396,contoso coffee maker,  Barcelona, 1 ,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00330,2026-10-01,C0050,CONTOSO COFFEE MAKER,Ciudad de México,4,"Buen producto, pero el manual solo viene en inglés."
+R01065,2026-08-16,C0283,CONTOSO HEADPHONES X2,MADRID,4,"Me encanta el Contoso Headphones X2, la entrega en Madrid fue rapidísima."
+R00955,29/05/2026,C0033,contoso headphones x2,rio de janeiro, 1 ,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00297,2026/05/25,C0244,Contoso Headphones X2,Ciudad de México,4 stars,"Producto correcto, nada especial. La entrega en Ciudad de México fue normal."
+R00009,05/07/2026,C0142,CONTOSO LAPTOP STAND,  Seattle,2,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R00705,2026-01-01,C0494,contoso robot vacuum,Madrid ,3/5,"Buen producto, pero el manual solo viene en inglés."
+R00964,2026-02-28,C0001,Contoso Coffee Maker,Bogotá ,3,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00847,22/01/2026,C0198,CONTOSO COFFEE MAKER,  São Paulo,3,"Buen producto, pero el manual solo viene en inglés."
+R00219,Aug 18 2026,C0106,Contoso Headphones X2,Porto,5/5,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00325,2026-09-08,C0133,CONTOSO HEADPHONES X2,  São Paulo,3 stars,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00604,2026/02/03,C0204,contoso laptop stand,SEATTLE,4,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00478,2026-09-22,C0195,contoso laptop stand,  Lisboa,4 stars,"Producto correcto, nada especial. La entrega en Lisboa fue normal."
+R00530,Jul 19 2026,C0269,Contoso Laptop Stand,London ,5 stars,   
+R00539,2026-01-01,C0400,contoso air fryer,LISBOA,1/5,Shipping to Lisboa took three weeks. I almost cancelled the order.
+R01142,Oct 17 2026,C0033,CONTOSO COFFEE MAKER,london,1,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00953,2026/04/22,C0127,Contoso Smart Watch,  Lisboa,1/5,   
+R00843,Feb 01 2026,C0053,contoso headphones x2,Barcelona,2/5,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00714,2026/09/30,C0574,contoso laptop stand,Madrid,4 stars,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00267,2026/04/25,C0255,contoso headphones x2,são paulo,5/5,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00118,2026/08/02,C0118,contoso robot vacuum,Ciudad de México,4/5,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00096,01/03/2026,C0047,Contoso Air Fryer,madrid,4 stars,"Buen producto, pero el manual solo viene en inglés."
+R00939,2026-07-09,C0051,CONTOSO SMART WATCH,  Lisboa,2 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00351,May 21 2026,C0352,contoso air fryer,  Ciudad de México, 3 ,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R01038,05/10/2026,C0098,CONTOSO LAPTOP STAND,Ciudad de México ,4 stars,Adorei o Contoso Laptop Stand! Chegou a Ciudad de México em dois dias e funciona perfeitamente.
+R00595,18/04/2026,C0081,contoso laptop stand,Rio de Janeiro,1,   
+R00300,Apr 06 2026,C0046,contoso headphones x2,  Barcelona,2 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00494,2026-01-04,C0342,contoso smart watch,  London,,"Producto correcto, nada especial. La entrega en London fue normal."
+R00704,11/07/2026,C0252,CONTOSO LAPTOP STAND,  London,n/a,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00383,Apr 25 2026,C0362,contoso coffee maker,  London,,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00086,29/03/2026,C0081,CONTOSO HEADPHONES X2,  London,1,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00713,03/02/2026,C0067,Contoso Headphones X2,seattle,3,"It's okay. Does what it says, nothing more."
+R00757,2026-09-17,C0474,Contoso Air Fryer,São Paulo,1 stars,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00749,2026/07/17,C0211,Contoso Coffee Maker,são paulo,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Coffee Maker.
+R00388,04/11/2026,C0597,Contoso Air Fryer,São Paulo ,5,The support team in São Paulo solved my question about the Contoso Air Fryer the same day.
+R00925,2026-03-03,C0464,Contoso Air Fryer,Lisboa ,2/5,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R01049,Aug 30 2026,C0216,contoso robot vacuum,BARCELONA, 4 ,"O Contoso Robot Vacuum é bom, mas a bateria dura menos do que o anunciado."
+R00259,2026/07/04,C0136,contoso air fryer,Seattle ,4 stars,"Me encanta el Contoso Air Fryer, la entrega en Seattle fue rapidísima."
+R01174,Apr 16 2026,C0146,CONTOSO AIR FRYER,porto,3/5,
+R00240,Jul 16 2026,C0419,CONTOSO COFFEE MAKER,  Bogotá,4 stars,Love the Contoso Coffee Maker. Setup took five minutes and it just works.
+R00970,2026-09-20,C0179,CONTOSO ROBOT VACUUM,RIO DE JANEIRO,2/5,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00774,2026/08/28,C0169,CONTOSO HEADPHONES X2,LONDON, 5 ,"Me encanta el Contoso Headphones X2, la entrega en London fue rapidísima."
+R00481,15/06/2026,C0127,Contoso Headphones X2,Bogotá,5 stars,"Me encanta el Contoso Headphones X2, la entrega en Bogotá fue rapidísima."
+R00308,2026/06/05,C0288,contoso smart watch,Barcelona, 5 ,Adorei o Contoso Smart Watch! Chegou a Barcelona em dois dias e funciona perfeitamente.
+R00001,06/05/2026,C0143,CONTOSO LAPTOP STAND,Porto,5,Adorei o Contoso Laptop Stand! Chegou a Porto em dois dias e funciona perfeitamente.
+R00587,02/08/2026,C0504,CONTOSO LAPTOP STAND,BOGOTÁ,5,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00235,02/10/2026,C0375,contoso headphones x2,MADRID,4 stars,"Me encanta el Contoso Headphones X2, la entrega en Madrid fue rapidísima."
+R01023,2026-07-01,C0228,CONTOSO COFFEE MAKER,São Paulo,1/5,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R01127,Oct 29 2026,C0001,contoso laptop stand,  Bogotá,3,"Buen producto, pero el manual solo viene en inglés."
+R00185,04/07/2026,C0064,CONTOSO LAPTOP STAND,Seattle,5 stars,Adorei o Contoso Laptop Stand! Chegou a Seattle em dois dias e funciona perfeitamente.
+R00145,Jul 08 2026,C0410,CONTOSO LAPTOP STAND,  Barcelona,1 stars,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R00493,14/10/2026,C0012,CONTOSO AIR FRYER,LISBOA,2/5,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R00409,2026/09/19,C0408,Contoso Robot Vacuum,Madrid , 1 ,Shipping to Madrid took three weeks. I almost cancelled the order.
+R00451,2026/04/20,C0023,CONTOSO SMART WATCH,lisboa,1,A entrega para Lisboa atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00262,2026-10-28,C0318,CONTOSO HEADPHONES X2,  London, 2 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R00700,28/07/2026,C0061,CONTOSO SMART WATCH,porto, 5 ,
+R01100,12/02/2026,C0543,contoso coffee maker,bogotá,4/5,"Producto correcto, nada especial. La entrega en Bogotá fue normal."
+R00799,2026-05-29,C0115,Contoso Headphones X2,rio de janeiro,1,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00278,24/04/2026,C0203,contoso headphones x2,porto,4,Adorei o Contoso Headphones X2! Chegou a Porto em dois dias e funciona perfeitamente.
+R00801,06/03/2026,C0110,contoso air fryer,Ciudad de México,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R00948,2026-05-19,C0152,contoso laptop stand,SEATTLE, 1 ,Shipping to Seattle took three weeks. I almost cancelled the order.
+R00740,Apr 02 2026,C0240,contoso smart watch,Madrid,1/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00747,15/07/2026,C0401,Contoso Robot Vacuum,Seattle ,4 stars,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R00066,Jun 02 2026,C0313,CONTOSO ROBOT VACUUM,Ciudad de México ,2,Customer service kept me on hold for an hour. Terrible experience.
+R00352,11/10/2026,C0206,Contoso Laptop Stand,London ,2/5,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01115,2026/08/16,C0462,CONTOSO HEADPHONES X2,madrid,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R01144,May 22 2026,C0463,CONTOSO LAPTOP STAND,RIO DE JANEIRO,5/5,"Me encanta el Contoso Laptop Stand, la entrega en Rio de Janeiro fue rapidísima."
+R00761,2026-01-25,C0400,CONTOSO LAPTOP STAND,london,n/a,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00184,2026/01/04,C0393,Contoso Headphones X2,  Bogotá,1/5,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Headphones X2 parecido mais barato.
+R00003,23/05/2026,C0221,contoso coffee maker,São Paulo,2,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00332,2026-08-03,C0524,CONTOSO ROBOT VACUUM,Madrid ,3,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R01035,2026/07/11,C0424,Contoso Laptop Stand,Rio de Janeiro , 1 ,A entrega para Rio de Janeiro atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00898,2026/06/15,C0015,Contoso Robot Vacuum,  Rio de Janeiro, 4 ,"Me encanta el Contoso Robot Vacuum, la entrega en Rio de Janeiro fue rapidísima."
+R00812,2026/02/20,C0066,CONTOSO LAPTOP STAND,Ciudad de México , 1 ,A entrega para Ciudad de México atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00222,May 07 2026,C0201,contoso air fryer,Porto, 2 ,El Contoso Air Fryer llegó roto y el servicio al cliente no me ayudó.
+R01046,Feb 09 2026,C0131,Contoso Laptop Stand,PORTO,5,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00047,07/09/2026,C0280,contoso smart watch,  Ciudad de México,1,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00296,Jan 16 2026,C0169,CONTOSO COFFEE MAKER,  Barcelona, 4 ,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00306,2026/05/27,C0421,contoso coffee maker,  Porto,3 stars,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R00274,20/05/2026,C0077,Contoso Laptop Stand,BARCELONA,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R01012,Apr 03 2026,C0016,Contoso Headphones X2,Seattle,1 stars,Shipping to Seattle took three weeks. I almost cancelled the order.
+R00270,07/10/2026,C0155,Contoso Smart Watch,  Seattle,1,Shipping to Seattle took three weeks. I almost cancelled the order.
+R00385,Feb 28 2026,C0491,contoso coffee maker,RIO DE JANEIRO,2,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00116,2026-03-03,C0510,CONTOSO HEADPHONES X2,  Madrid, 2 ,A entrega para Madrid atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00702,2026/02/28,C0063,contoso headphones x2,  Bogotá,4,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R00498,2026/06/07,C0033,contoso air fryer,  São Paulo,3,Comprei o Contoso Air Fryer para oferecer. Ainda não sei se ela gostou.
+R00188,01/02/2026,C0587,CONTOSO SMART WATCH,PORTO, 3 ,"The Contoso Smart Watch works fine, but the price went up a lot since last year."
+R00655,2026-07-03,C0377,CONTOSO LAPTOP STAND,MADRID,3 stars,"It's okay. Does what it says, nothing more."
+R00162,13/06/2026,C0478,Contoso Smart Watch,london,3 stars,"Producto correcto, nada especial. La entrega en London fue normal."
+R00777,May 12 2026,C0475,contoso robot vacuum,  London,4/5,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00597,28/10/2026,C0190,CONTOSO COFFEE MAKER,porto,3,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00365,2026-11-17,C0216,CONTOSO HEADPHONES X2,LONDON,3 stars,"Producto correcto, nada especial. La entrega en London fue normal."
+R00343,Oct 21 2026,C0091,contoso headphones x2,  Porto,2/5,Customer service kept me on hold for an hour. Terrible experience.
+R00649,2026/04/15,C0185,Contoso Headphones X2,Porto ,1/5,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00628,2026-10-29,C0503,CONTOSO SMART WATCH,bogotá,2,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00391,Sep 25 2026,C0380,Contoso Robot Vacuum,London ,5 stars,Adorei o Contoso Robot Vacuum! Chegou a London em dois dias e funciona perfeitamente.
+R00659,2026-07-31,C0476,CONTOSO COFFEE MAKER,London ,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R01161,Feb 18 2026,C0290,CONTOSO HEADPHONES X2,Rio de Janeiro, 3 ,"It's okay. Does what it says, nothing more."
+R00366,2026-03-20,C0471,CONTOSO LAPTOP STAND,ciudad de méxico,3,"Buen producto, pero el manual solo viene en inglés."
+R00769,2026-04-30,C0128,contoso headphones x2,LONDON,3 stars,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00802,2026/03/17,C0150,CONTOSO SMART WATCH,Rio de Janeiro,2,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00599,2026-03-29,C0102,Contoso Robot Vacuum,Rio de Janeiro ,5 stars,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00582,Jul 09 2026,C0382,Contoso Smart Watch,ciudad de méxico,5/5,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R00069,06/10/2026,C0153,contoso laptop stand,RIO DE JANEIRO,1,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R00224,Apr 01 2026,C0327,contoso laptop stand,  Rio de Janeiro,2,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00389,Apr 28 2026,C0395,Contoso Smart Watch,Bogotá,3,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00960,2026/10/25,C0131,CONTOSO HEADPHONES X2,Seattle ,1,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01077,18/10/2026,C0134,CONTOSO SMART WATCH,seattle,3,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00502,2026/01/12,C0215,contoso coffee maker,PORTO, 4 ,"O Contoso Coffee Maker é bom, mas a bateria dura menos do que o anunciado."
+R00253,2026-02-18,C0219,contoso laptop stand,Rio de Janeiro, 1 ,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R00393,2026-01-04,C0533,Contoso Air Fryer,  Madrid, 4 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Air Fryer.
+R00244,2026/04/18,C0439,Contoso Coffee Maker,Bogotá , 4 ,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00113,27/01/2026,C0162,CONTOSO SMART WATCH,Seattle,3,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00054,2026-07-09,C0519,CONTOSO ROBOT VACUUM,lisboa,2,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00924,Oct 21 2026,C0446,contoso smart watch,seattle, 3 ,"It's okay. Does what it says, nothing more."
+R00386,21/10/2026,C0138,CONTOSO COFFEE MAKER,Rio de Janeiro ,4,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R01041,2026/07/21,C0560,CONTOSO HEADPHONES X2,Ciudad de México,5 stars,Adorei o Contoso Headphones X2! Chegou a Ciudad de México em dois dias e funciona perfeitamente.
+R00890,2026-05-15,C0059,CONTOSO LAPTOP STAND,CIUDAD DE MÉXICO,4,
+R00144,Oct 06 2026,C0260,Contoso Coffee Maker,BARCELONA,2/5,A entrega para Barcelona atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00315,2026/05/10,C0282,contoso headphones x2,  Seattle,4/5,Adorei o Contoso Headphones X2! Chegou a Seattle em dois dias e funciona perfeitamente.
+R00903,2026-11-14,C0090,Contoso Laptop Stand,Ciudad de México,4,"Buen producto, pero el manual solo viene en inglés."
+R00445,Jul 04 2026,C0378,CONTOSO AIR FRYER,Porto,1,Customer service kept me on hold for an hour. Terrible experience.
+R00370,2026/06/02,C0012,CONTOSO ROBOT VACUUM,Madrid ,,"Buen producto, pero el manual solo viene en inglés."
+R00405,Jun 11 2026,C0362,CONTOSO LAPTOP STAND,Rio de Janeiro ,3,"It's okay. Does what it says, nothing more."
+R00872,2026-02-26,C0358,contoso smart watch,LONDON,1/5,Shipping to London took three weeks. I almost cancelled the order.
+R00926,2026/08/25,C0135,contoso coffee maker,Madrid,4,Adorei o Contoso Coffee Maker! Chegou a Madrid em dois dias e funciona perfeitamente.
+R00469,02/08/2026,C0587,Contoso Headphones X2,  Porto,1/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00065,2026-05-08,C0572,contoso headphones x2,Seattle ,1,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01080,Apr 19 2026,C0386,contoso air fryer,LONDON,4,"It's okay. Does what it says, nothing more."
+R00879,Jun 10 2026,C0390,Contoso Robot Vacuum,Porto,2/5,Customer service kept me on hold for an hour. Terrible experience.
+R00796,05/05/2026,C0175,CONTOSO COFFEE MAKER,Bogotá,3,"It's okay. Does what it says, nothing more."
+R00252,2026-05-09,C0381,CONTOSO SMART WATCH,PORTO,4,"Buen producto, pero el manual solo viene en inglés."
+R00217,2026/02/13,C0253,CONTOSO AIR FRYER,São Paulo,4,"It's okay. Does what it says, nothing more."
+R01055,2026-09-01,C0332,Contoso Robot Vacuum,São Paulo, 4 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R01153,Feb 03 2026,C0308,Contoso Coffee Maker,Barcelona,n/a,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R01188,2026-07-23,C0204,Contoso Laptop Stand,London,1,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00966,2026-11-12,C0443,Contoso Robot Vacuum,Madrid, 4 ,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R00281,Jun 01 2026,C0422,CONTOSO AIR FRYER,  São Paulo,4,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00124,2026-05-27,C0093,CONTOSO AIR FRYER,Lisboa ,5,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00414,Apr 01 2026,C0512,Contoso Laptop Stand,São Paulo ,1,Shipping to São Paulo took three weeks. I almost cancelled the order.
+R00834,04/01/2026,C0257,Contoso Headphones X2,  Ciudad de México,5 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Headphones X2."
+R00283,19/05/2026,C0027,contoso robot vacuum,London , 2 ,   
+R00312,2026/05/04,C0501,CONTOSO AIR FRYER,  Porto, 3 ,"It's okay. Does what it says, nothing more."
+R00651,15/06/2026,C0030,Contoso Coffee Maker,  Ciudad de México,1 stars,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00154,2026/07/04,C0479,CONTOSO HEADPHONES X2,RIO DE JANEIRO,1,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R01083,2026-04-07,C0217,contoso coffee maker,  Rio de Janeiro,5,Love the Contoso Coffee Maker. Setup took five minutes and it just works.
+R00074,2026/02/15,C0259,contoso air fryer,London,5 stars,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00630,2026/06/08,C0125,CONTOSO COFFEE MAKER,RIO DE JANEIRO,2 stars,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00987,02/05/2026,C0095,CONTOSO HEADPHONES X2,Barcelona, 1 ,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R01111,Feb 06 2026,C0267,CONTOSO AIR FRYER,London ,2,Shipping to London took three weeks. I almost cancelled the order.
+R00486,05/04/2026,C0057,CONTOSO LAPTOP STAND,london,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00559,2026-03-11,C0477,contoso laptop stand,  Seattle, 5 ,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00017,May 23 2026,C0220,CONTOSO SMART WATCH,PORTO,3,"O Contoso Smart Watch é bom, mas a bateria dura menos do que o anunciado."
+R00759,2026/08/30,C0166,Contoso Laptop Stand,Rio de Janeiro,1,Customer service kept me on hold for an hour. Terrible experience.
+R00633,2026/11/05,C0465,CONTOSO ROBOT VACUUM,Porto,2,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00367,May 13 2026,C0398,contoso smart watch,  London,4 stars,"Me encanta el Contoso Smart Watch, la entrega en London fue rapidísima."
+R00500,2026/09/05,C0336,Contoso Robot Vacuum,São Paulo,5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00432,11/02/2026,C0058,contoso smart watch,  Bogotá,5,"Excelente qualidade, o Contoso Smart Watch superou as minhas expectativas."
+R00991,2026/01/28,C0421,CONTOSO LAPTOP STAND,London ,3 stars,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00227,Nov 03 2026,C0597,contoso air fryer,Ciudad de México ,5,"Me encanta el Contoso Air Fryer, la entrega en Ciudad de México fue rapidísima."
+R00568,2026-05-03,C0490,CONTOSO ROBOT VACUUM,Rio de Janeiro , 5 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00434,2026/06/09,C0163,CONTOSO ROBOT VACUUM,Rio de Janeiro,2,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00449,Jul 10 2026,C0441,CONTOSO SMART WATCH,barcelona,4,"Producto correcto, nada especial. La entrega en Barcelona fue normal."
+R00743,30/08/2026,C0408,Contoso Smart Watch,CIUDAD DE MÉXICO, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R01093,2026-07-15,C0346,CONTOSO HEADPHONES X2,seattle,3 stars,"Buen producto, pero el manual solo viene en inglés."
+R01028,May 30 2026,C0502,CONTOSO LAPTOP STAND,  São Paulo,1,A entrega para São Paulo atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00075,28/01/2026,C0531,contoso coffee maker,London ,2 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00041,Aug 22 2026,C0590,Contoso Coffee Maker,  Rio de Janeiro,1 stars,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00558,Mar 11 2026,C0199,CONTOSO AIR FRYER,são paulo,2/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00603,2026-09-09,C0406,contoso air fryer,Barcelona ,4,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00629,Jul 05 2026,C0377,contoso laptop stand,Rio de Janeiro,1,
+R01109,2026-02-03,C0212,CONTOSO HEADPHONES X2,  Barcelona,5 stars,Love the Contoso Headphones X2. Setup took five minutes and it just works.
+R00226,Feb 05 2026,C0512,Contoso Laptop Stand,rio de janeiro, 2 ,Customer service kept me on hold for an hour. Terrible experience.
+R00716,Aug 04 2026,C0324,Contoso Laptop Stand,  Rio de Janeiro, 5 ,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R01178,2026-01-30,C0287,CONTOSO LAPTOP STAND,bogotá,2/5,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R00137,2026-08-18,C0082,Contoso Smart Watch,bogotá, 5 ,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R00132,06/07/2026,C0455,CONTOSO HEADPHONES X2,bogotá,5 stars,"Excelente qualidade, o Contoso Headphones X2 superou as minhas expectativas."
+R00859,05/02/2026,C0074,contoso headphones x2,CIUDAD DE MÉXICO,3 stars,"It's okay. Does what it says, nothing more."
+R01051,Nov 16 2026,C0161,Contoso Air Fryer,barcelona,4,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00813,2026-02-02,C0213,CONTOSO AIR FRYER,London, 4 ,"Producto correcto, nada especial. La entrega en London fue normal."
+R00138,2026/02/26,C0244,contoso laptop stand,Seattle,4,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00033,Feb 25 2026,C0040,contoso laptop stand,RIO DE JANEIRO, 1 ,O Contoso Laptop Stand parou de funcionar depois de uma semana. Muito decepcionado.
+R00944,Jan 07 2026,C0439,contoso headphones x2,Barcelona, 1 ,Customer service kept me on hold for an hour. Terrible experience.
+R00831,2026/09/05,C0272,Contoso Robot Vacuum,Porto,2,A entrega para Porto atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00179,Jul 28 2026,C0489,CONTOSO LAPTOP STAND,SÃO PAULO,4/5,Adorei o Contoso Laptop Stand! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00285,01/07/2026,C0181,Contoso Laptop Stand,Lisboa ,5/5,The support team in Lisboa solved my question about the Contoso Laptop Stand the same day.
+R00247,2026/10/23,C0425,contoso headphones x2,  Ciudad de México,1,Shipping to Ciudad de México took three weeks. I almost cancelled the order.
+R00938,2026-03-02,C0363,contoso robot vacuum,BOGOTÁ, 2 ,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00404,Jun 23 2026,C0472,CONTOSO AIR FRYER,Seattle,1 stars,Shipping to Seattle took three weeks. I almost cancelled the order.
+R01034,23/09/2026,C0371,CONTOSO ROBOT VACUUM,PORTO, 3 ,"Buen producto, pero el manual solo viene en inglés."
+R00321,2026/04/24,C0229,CONTOSO LAPTOP STAND,barcelona,3 stars,"Buen producto, pero el manual solo viene en inglés."
+R00143,2026-03-11,C0469,Contoso Laptop Stand,bogotá, 3 ,"Buen producto, pero el manual solo viene en inglés."
+R00002,2026-09-16,C0575,Contoso Coffee Maker,Porto ,4 stars,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Coffee Maker.
+R00080,Oct 03 2026,C0354,contoso robot vacuum,Bogotá ,5,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00976,Mar 24 2026,C0542,Contoso Air Fryer,Madrid,4,
+R00446,2026-09-23,C0104,CONTOSO COFFEE MAKER,MADRID,4,"Me encanta el Contoso Coffee Maker, la entrega en Madrid fue rapidísima."
+R00424,04/10/2026,C0468,CONTOSO SMART WATCH,London ,1 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00989,30/05/2026,C0408,contoso smart watch,Seattle,3,"Buen producto, pero el manual solo viene en inglés."
+R00988,2026-05-08,C0079,Contoso Robot Vacuum,SEATTLE,4 stars,"Excelente qualidade, o Contoso Robot Vacuum superou as minhas expectativas."
+R00765,Jan 07 2026,C0218,contoso coffee maker,CIUDAD DE MÉXICO,4,"Buen producto, pero el manual solo viene en inglés."
+R01036,2026-09-06,C0161,contoso coffee maker,london,5,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00127,2026-11-03,C0343,Contoso Smart Watch,ciudad de méxico,2,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00471,2026-02-04,C0189,contoso headphones x2,SEATTLE,5,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00464,26/05/2026,C0278,Contoso Coffee Maker,  Madrid,4,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00387,2026-11-03,C0291,Contoso Headphones X2,MADRID,5 stars,"Great value for money, the Contoso Headphones X2 is worth every cent."
+R00426,2026-10-01,C0504,contoso headphones x2,barcelona,2,A entrega para Barcelona atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00194,2026/03/21,C0194,CONTOSO HEADPHONES X2,Rio de Janeiro,2,Customer service kept me on hold for an hour. Terrible experience.
+R00913,2026-07-20,C0503,Contoso Coffee Maker,  Bogotá,1,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00572,2026/08/31,C0431,contoso smart watch,Ciudad de México,,"It's okay. Does what it says, nothing more."
+R01032,2026/01/24,C0459,contoso smart watch,BOGOTÁ,5,The support team in Bogotá solved my question about the Contoso Smart Watch the same day.
+R01171,2026/03/11,C0001,Contoso Air Fryer,bogotá,2,Customer service kept me on hold for an hour. Terrible experience.
+R00839,Aug 11 2026,C0297,contoso laptop stand,  Barcelona,1,The Contoso Laptop Stand arrived damaged and the box was open. Not happy.
+R00725,Mar 17 2026,C0317,CONTOSO SMART WATCH,seattle,,"Producto correcto, nada especial. La entrega en Seattle fue normal."
+R00394,2026/10/27,C0268,CONTOSO SMART WATCH,  Porto,5,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R00600,Jul 14 2026,C0220,CONTOSO AIR FRYER,PORTO,5 stars,"Great value for money, the Contoso Air Fryer is worth every cent."
+R01180,Nov 07 2026,C0044,CONTOSO SMART WATCH,Porto,2,Shipping to Porto took three weeks. I almost cancelled the order.
+R00744,2026/02/13,C0193,contoso robot vacuum,  Bogotá, 2 ,Customer service kept me on hold for an hour. Terrible experience.
+R00589,2026/03/16,C0473,CONTOSO COFFEE MAKER,MADRID,4/5,"Great value for money, the Contoso Coffee Maker is worth every cent."
+R00031,03/07/2026,C0256,CONTOSO COFFEE MAKER,Madrid,1/5,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00768,2026/02/04,C0019,CONTOSO LAPTOP STAND,Barcelona ,4 stars,"It's okay. Does what it says, nothing more."
+R01068,2026/03/09,C0055,contoso headphones x2,madrid, 3 ,"It's okay. Does what it says, nothing more."
+R00993,2026-09-13,C0277,contoso laptop stand,Bogotá ,4 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00357,09/05/2026,C0454,Contoso Smart Watch,london,4,"Excelente qualidade, o Contoso Smart Watch superou as minhas expectativas."
+R00650,2026-08-02,C0253,contoso headphones x2,Seattle,4/5,
+R01125,2026-02-20,C0327,CONTOSO ROBOT VACUUM,Seattle, 2 ,Shipping to Seattle took three weeks. I almost cancelled the order.
+R00985,14/01/2026,C0548,CONTOSO SMART WATCH,  Rio de Janeiro,4,Adorei o Contoso Smart Watch! Chegou a Rio de Janeiro em dois dias e funciona perfeitamente.
+R00435,27/01/2026,C0116,Contoso Laptop Stand,  Madrid,5/5,   
+R00156,Mar 08 2026,C0515,Contoso Headphones X2,London,3,"Buen producto, pero el manual solo viene en inglés."
+R00832,Nov 13 2026,C0059,contoso laptop stand,London,5,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00030,08/02/2026,C0559,Contoso Air Fryer,london,4,Adorei o Contoso Air Fryer! Chegou a London em dois dias e funciona perfeitamente.
+R00957,11/10/2026,C0309,contoso headphones x2,Madrid,5/5,Love the Contoso Headphones X2. Setup took five minutes and it just works.
+R00790,Jun 22 2026,C0345,contoso robot vacuum,madrid,2/5,Shipping to Madrid took three weeks. I almost cancelled the order.
+R00207,2026-09-26,C0077,CONTOSO AIR FRYER,São Paulo,3,"Producto correcto, nada especial. La entrega en São Paulo fue normal."
+R00995,2026-06-06,C0555,contoso laptop stand,Ciudad de México,3,"Producto correcto, nada especial. La entrega en Ciudad de México fue normal."
+R00248,Jul 08 2026,C0500,contoso coffee maker,Ciudad de México ,4,"O Contoso Coffee Maker é bom, mas a bateria dura menos do que o anunciado."
+R00653,Feb 06 2026,C0095,contoso laptop stand,madrid, 1 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00681,2026-06-26,C0287,CONTOSO LAPTOP STAND,London , 2 ,A entrega para London atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00296,Jan 16 2026,C0169,CONTOSO COFFEE MAKER,  Barcelona, 4 ,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R00415,2026-07-23,C0168,Contoso Smart Watch,MADRID,3/5,"Producto correcto, nada especial. La entrega en Madrid fue normal."
+R01053,22/02/2026,C0287,Contoso Headphones X2,porto,3,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00257,11/06/2026,C0254,contoso laptop stand,Ciudad de México, 2 ,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00264,10/07/2026,C0276,CONTOSO ROBOT VACUUM,London,1,O Contoso Robot Vacuum parou de funcionar depois de uma semana. Muito decepcionado.
+R00053,31/10/2026,C0105,CONTOSO AIR FRYER,ciudad de méxico,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Air Fryer.
+R00590,2026-05-30,C0527,Contoso Air Fryer,BARCELONA,5,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00922,2026/04/21,C0381,Contoso Headphones X2,barcelona,n/a,
+R01054,Nov 12 2026,C0215,Contoso Robot Vacuum,Ciudad de México, 2 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Robot Vacuum parecido mais barato.
+R00417,2026/05/26,C0333,CONTOSO ROBOT VACUUM,Rio de Janeiro ,3 stars,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00523,2026-11-10,C0352,CONTOSO LAPTOP STAND,Porto,4 stars,"It's okay. Does what it says, nothing more."
+R00120,2026-03-28,C0523,CONTOSO LAPTOP STAND,Barcelona,5,The support team in Barcelona solved my question about the Contoso Laptop Stand the same day.
+R00792,2026/09/29,C0255,contoso headphones x2,  Lisboa,3,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R01107,09/11/2026,C0171,CONTOSO LAPTOP STAND,  Ciudad de México,,Adorei o Contoso Laptop Stand! Chegou a Ciudad de México em dois dias e funciona perfeitamente.
+R01166,Jul 07 2026,C0027,CONTOSO SMART WATCH,LONDON,1,O Contoso Smart Watch parou de funcionar depois de uma semana. Muito decepcionado.
+R01066,2026/03/02,C0478,CONTOSO COFFEE MAKER,Madrid,2,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R00467,2026/01/10,C0361,contoso smart watch,bogotá, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00203,2026/10/10,C0290,contoso laptop stand,  Rio de Janeiro,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00588,Oct 17 2026,C0265,CONTOSO COFFEE MAKER,  Seattle,2,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00148,2026-01-30,C0416,contoso smart watch,Seattle , 2 ,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00829,Nov 07 2026,C0173,CONTOSO HEADPHONES X2,London , 3 ,"It's okay. Does what it says, nothing more."
+R00193,2026-04-25,C0024,contoso headphones x2,  London,1,Demasiado caro. Volveré a comprar en Fabrikam.
+R00158,31/10/2026,C0176,CONTOSO ROBOT VACUUM,Porto ,3,"O Contoso Robot Vacuum é bom, mas a bateria dura menos do que o anunciado."
+R00340,07/01/2026,C0347,CONTOSO COFFEE MAKER,Madrid ,4,"Buen producto, pero el manual solo viene en inglés."
+R00331,31/08/2026,C0211,CONTOSO AIR FRYER,Ciudad de México,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00027,2026/10/11,C0107,Contoso Robot Vacuum,madrid,3,Comprei o Contoso Robot Vacuum para oferecer. Ainda não sei se ela gostou.
+R00690,Apr 19 2026,C0485,Contoso Headphones X2,LONDON,3,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R00007,2026-06-16,C0235,Contoso Air Fryer,madrid,3 stars,"Buen producto, pero el manual solo viene en inglés."
+R01186,Jun 10 2026,C0191,contoso laptop stand,PORTO,4/5,"Buen producto, pero el manual solo viene en inglés."
+R01154,08/05/2026,C0579,Contoso Laptop Stand,BARCELONA,4,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00870,12/03/2026,C0393,contoso air fryer,Seattle ,4 stars,"Buen producto, pero el manual solo viene en inglés."
+R00236,Nov 02 2026,C0402,CONTOSO AIR FRYER,London,4/5,"Buen producto, pero el manual solo viene en inglés."
+R00549,09/07/2026,C0450,Contoso Smart Watch,São Paulo ,1,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R01187,2026/03/28,C0017,Contoso Smart Watch,BOGOTÁ,1,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R00169,2026/06/17,C0167,contoso headphones x2,Seattle ,3/5,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R00581,Apr 10 2026,C0326,CONTOSO LAPTOP STAND,Porto ,4,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00731,02/04/2026,C0023,Contoso Smart Watch,são paulo,1,
+R00708,2026/11/03,C0017,CONTOSO SMART WATCH,BARCELONA,,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R00251,Aug 14 2026,C0001,contoso air fryer,LISBOA, 4 ,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00362,2026-10-15,C0118,CONTOSO SMART WATCH,rio de janeiro,4 stars,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R01070,2026-03-29,C0600,contoso smart watch,BARCELONA,4,"Buen producto, pero el manual solo viene en inglés."
+R00522,2026-08-27,C0536,CONTOSO AIR FRYER,Porto, 5 ,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00965,2026-07-20,C0125,contoso coffee maker,  Bogotá,5 stars,Adorei o Contoso Coffee Maker! Chegou a Bogotá em dois dias e funciona perfeitamente.
+R00788,Feb 13 2026,C0128,contoso laptop stand,São Paulo,5/5,
+R01123,2026/05/06,C0188,CONTOSO COFFEE MAKER,BOGOTÁ, 3 ,"The Contoso Coffee Maker works fine, but the price went up a lot since last year."
+R01079,2026-08-12,C0251,Contoso Coffee Maker,São Paulo ,4/5,
+R00425,Feb 15 2026,C0316,contoso smart watch,  Barcelona,,Shipping to Barcelona took three weeks. I almost cancelled the order.
+R00956,2026/06/04,C0178,CONTOSO AIR FRYER,  Ciudad de México,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00050,2026-01-10,C0359,Contoso Air Fryer,Madrid,5,"Me encanta el Contoso Air Fryer, la entrega en Madrid fue rapidísima."
+R00797,2026/04/23,C0488,CONTOSO HEADPHONES X2,Barcelona, 2 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00887,2026/08/21,C0174,contoso robot vacuum,PORTO,1,Shipping to Porto took three weeks. I almost cancelled the order.
+R00507,2026-08-28,C0467,contoso air fryer,  Seattle,4 stars,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R00521,2026/10/07,C0035,Contoso Headphones X2,London ,2 stars,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R00711,2026-04-09,C0311,CONTOSO COFFEE MAKER,MADRID, 4 ,"It's okay. Does what it says, nothing more."
+R00142,2026-03-10,C0361,CONTOSO LAPTOP STAND,porto, 4 ,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00764,Oct 05 2026,C0439,Contoso Laptop Stand,RIO DE JANEIRO, 3 ,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00770,01/06/2026,C0156,contoso coffee maker,SÃO PAULO,2,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00186,08/07/2026,C0225,Contoso Robot Vacuum,  Madrid, 5 ,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00615,2026-05-17,C0481,CONTOSO LAPTOP STAND,Ciudad de México,4/5,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00359,2026/10/27,C0006,contoso robot vacuum,  Madrid, 4 ,   
+R01082,2026/05/01,C0371,contoso coffee maker,Rio de Janeiro ,3,Comprei o Contoso Coffee Maker para oferecer. Ainda não sei se ela gostou.
+R01148,2026/02/05,C0323,Contoso Coffee Maker,SÃO PAULO, 4 ,"Producto correcto, nada especial. La entrega en São Paulo fue normal."
+R00336,2026-08-07,C0098,Contoso Coffee Maker,Madrid, 2 ,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00624,20/05/2026,C0030,contoso laptop stand,lisboa,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00755,23/01/2026,C0162,contoso laptop stand,Seattle ,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00679,2026-03-16,C0530,Contoso Robot Vacuum,Barcelona,5/5,Adorei o Contoso Robot Vacuum! Chegou a Barcelona em dois dias e funciona perfeitamente.
+R00182,2026-04-09,C0339,Contoso Headphones X2,  London,n/a,Customer service kept me on hold for an hour. Terrible experience.
+R00280,Jan 16 2026,C0437,Contoso Robot Vacuum,ciudad de méxico, 2 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00078,30/08/2026,C0468,CONTOSO ROBOT VACUUM,MADRID,2 stars,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R01103,Mar 23 2026,C0564,contoso coffee maker,seattle, 1 ,A entrega para Seattle atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01139,2026/10/21,C0571,CONTOSO COFFEE MAKER,bogotá,5,The support team in Bogotá solved my question about the Contoso Coffee Maker the same day.
+R01160,Sep 02 2026,C0585,Contoso Smart Watch,SEATTLE, 3 ,"It's okay. Does what it says, nothing more."
+R00214,17/04/2026,C0408,Contoso Coffee Maker,são paulo, 1 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Coffee Maker parecido mais barato.
+R00479,2026-05-31,C0530,Contoso Smart Watch,  Bogotá,5 stars,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00900,2026/04/21,C0215,Contoso Air Fryer,London ,5,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00302,21/10/2026,C0488,contoso robot vacuum,Ciudad de México,4 stars,"Producto correcto, nada especial. La entrega en Ciudad de México fue normal."
+R00329,09/03/2026,C0023,CONTOSO AIR FRYER,Lisboa , 4 ,The support team in Lisboa solved my question about the Contoso Air Fryer the same day.
+R00928,2026/07/21,C0466,contoso smart watch,Bogotá,3/5,Comprei o Contoso Smart Watch para oferecer. Ainda não sei se ela gostou.
+R00750,Jul 30 2026,C0161,Contoso Robot Vacuum,LISBOA,5,"Great value for money, the Contoso Robot Vacuum is worth every cent."
+R01021,Jan 04 2026,C0027,contoso coffee maker,SEATTLE,4/5,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R00728,2026-04-23,C0229,CONTOSO COFFEE MAKER,BOGOTÁ,5 stars,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R00244,2026/04/18,C0439,Contoso Coffee Maker,Bogotá , 4 ,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00427,Apr 07 2026,C0575,contoso robot vacuum,  Rio de Janeiro, 5 ,Adorei o Contoso Robot Vacuum! Chegou a Rio de Janeiro em dois dias e funciona perfeitamente.
+R01037,Jul 13 2026,C0135,CONTOSO HEADPHONES X2,lisboa,1,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R01022,2026/08/21,C0113,CONTOSO LAPTOP STAND,Bogotá,3 stars,"O Contoso Laptop Stand é bom, mas a bateria dura menos do que o anunciado."
+R00448,Oct 09 2026,C0517,contoso air fryer,PORTO,4,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00983,2026-02-07,C0355,Contoso Smart Watch,  Lisboa,5,The support team in Lisboa solved my question about the Contoso Smart Watch the same day.
+R00654,Mar 25 2026,C0413,contoso air fryer,PORTO,4,Adorei o Contoso Air Fryer! Chegou a Porto em dois dias e funciona perfeitamente.
+R00276,2026/04/21,C0152,Contoso Headphones X2,MADRID,3/5,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R01182,2026-08-24,C0409,CONTOSO COFFEE MAKER,  Barcelona,4,"Buen producto, pero el manual solo viene en inglés."
+R00885,2026/03/24,C0459,Contoso Laptop Stand,rio de janeiro,4/5,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00136,11/07/2026,C0029,contoso smart watch,Rio de Janeiro,1/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00045,Apr 29 2026,C0157,CONTOSO ROBOT VACUUM,PORTO,4,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00611,01/09/2026,C0519,Contoso Laptop Stand,  Bogotá,4/5,"It's okay. Does what it says, nothing more."
+R00876,2026-05-27,C0160,Contoso Air Fryer,Barcelona,1,Customer service kept me on hold for an hour. Terrible experience.
+R00867,2026-06-28,C0278,contoso laptop stand,madrid,4/5,Comprei o Contoso Laptop Stand para oferecer. Ainda não sei se ela gostou.
+R00475,24/04/2026,C0210,Contoso Air Fryer,LISBOA,2 stars,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00051,03/05/2026,C0485,CONTOSO HEADPHONES X2,Lisboa,3,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R00601,2026/09/11,C0296,CONTOSO COFFEE MAKER,Bogotá,4,"Muy buena relación calidad-precio, recomiendo el Contoso Coffee Maker."
+R00969,2026/01/22,C0143,contoso robot vacuum,  Madrid,5/5,
+R00844,25/01/2026,C0042,Contoso Laptop Stand,Ciudad de México,5/5,The support team in Ciudad de México solved my question about the Contoso Laptop Stand the same day.
+R01164,Apr 07 2026,C0463,Contoso Robot Vacuum,  Bogotá,2,Shipping to Bogotá took three weeks. I almost cancelled the order.
+R00598,24/03/2026,C0518,CONTOSO SMART WATCH,Seattle,2,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R01050,Mar 18 2026,C0069,Contoso Coffee Maker,barcelona, 1 ,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00874,2026-10-25,C0489,CONTOSO AIR FRYER,BARCELONA,4,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00732,Jun 06 2026,C0246,contoso laptop stand,porto, 1 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00547,2026-02-24,C0510,CONTOSO ROBOT VACUUM,São Paulo , 3 ,"The Contoso Robot Vacuum works fine, but the price went up a lot since last year."
+R00620,Oct 23 2026,C0219,CONTOSO ROBOT VACUUM,  São Paulo,4/5,Adorei o Contoso Robot Vacuum! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R00476,2026-07-27,C0390,CONTOSO SMART WATCH,bogotá,5 stars,The support team in Bogotá solved my question about the Contoso Smart Watch the same day.
+R00292,13/06/2026,C0091,CONTOSO LAPTOP STAND,porto,5 stars,
+R00110,21/10/2026,C0440,CONTOSO ROBOT VACUUM,Barcelona ,5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R01102,03/10/2026,C0388,CONTOSO LAPTOP STAND,Bogotá,5,The support team in Bogotá solved my question about the Contoso Laptop Stand the same day.
+R00915,2026-09-05,C0163,CONTOSO COFFEE MAKER,porto,,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Coffee Maker parecido mais barato.
+R00923,2026-04-30,C0395,contoso headphones x2,Bogotá , 4 ,"The Contoso Headphones X2 works fine, but the price went up a lot since last year."
+R00897,01/09/2026,C0448,contoso headphones x2,Barcelona ,2 stars,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00077,17/02/2026,C0117,contoso smart watch,London, 5 ,Adorei o Contoso Smart Watch! Chegou a London em dois dias e funciona perfeitamente.
+R00153,03/06/2026,C0179,contoso smart watch,Barcelona , 5 ,"Me encanta el Contoso Smart Watch, la entrega en Barcelona fue rapidísima."
+R01094,2026-08-10,C0197,CONTOSO LAPTOP STAND,madrid,3/5,"Buen producto, pero el manual solo viene en inglés."
+R00806,2026-06-15,C0312,contoso robot vacuum,CIUDAD DE MÉXICO,4,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00665,01/03/2026,C0157,CONTOSO HEADPHONES X2,  Bogotá,1 stars,The Contoso Headphones X2 arrived damaged and the box was open. Not happy.
+R00234,2026-07-22,C0203,contoso air fryer,São Paulo ,5 stars,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00910,Oct 20 2026,C0026,CONTOSO ROBOT VACUUM,SÃO PAULO,4 stars,Adorei o Contoso Robot Vacuum! Chegou a São Paulo em dois dias e funciona perfeitamente.
+R01098,2026/11/01,C0555,contoso laptop stand,  Seattle,2,   
+R00821,2026-06-18,C0372,contoso coffee maker,london, 1 ,The Contoso Coffee Maker arrived damaged and the box was open. Not happy.
+R00407,01/05/2026,C0272,Contoso Laptop Stand,RIO DE JANEIRO, 1 ,Shipping to Rio de Janeiro took three weeks. I almost cancelled the order.
+R00101,2026-03-31,C0027,Contoso Smart Watch,São Paulo,5/5,Love the Contoso Smart Watch. Setup took five minutes and it just works.
+R00661,2026/11/16,C0350,Contoso Robot Vacuum,BOGOTÁ, 4 ,"It's okay. Does what it says, nothing more."
+R00465,May 30 2026,C0237,contoso laptop stand,Barcelona ,4,"Muy buena relación calidad-precio, recomiendo el Contoso Laptop Stand."
+R00313,2026-05-13,C0292,Contoso Robot Vacuum,  Barcelona,1,El Contoso Robot Vacuum llegó roto y el servicio al cliente no me ayudó.
+R00210,19/02/2026,C0247,Contoso Laptop Stand,Ciudad de México ,4,"Great value for money, the Contoso Laptop Stand is worth every cent."
+R00106,20/08/2026,C0424,contoso laptop stand,  London,5 stars,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Laptop Stand.
+R00990,2026/08/16,C0376,CONTOSO HEADPHONES X2,bogotá, 1 ,El Contoso Headphones X2 llegó roto y el servicio al cliente no me ayudó.
+R00632,Sep 09 2026,C0423,contoso air fryer,  Lisboa,1,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00131,13/11/2026,C0386,Contoso Laptop Stand,LONDON, 5 ,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00643,2026/01/03,C0517,CONTOSO SMART WATCH,  Seattle,3/5,"It's okay. Does what it says, nothing more."
+R00157,2026/02/10,C0202,CONTOSO SMART WATCH,Rio de Janeiro ,2/5,El Contoso Smart Watch llegó roto y el servicio al cliente no me ayudó.
+R00215,2026-03-13,C0513,CONTOSO AIR FRYER,london,2,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R00429,04/04/2026,C0297,Contoso Smart Watch,  Ciudad de México,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Smart Watch.
+R01101,2026/11/16,C0579,contoso air fryer,  Lisboa,4,Love the Contoso Air Fryer. Setup took five minutes and it just works.
+R01043,Mar 14 2026,C0485,CONTOSO AIR FRYER,Seattle , 4 ,The support team in Seattle solved my question about the Contoso Air Fryer the same day.
+R00753,2026-10-22,C0094,contoso robot vacuum,  Bogotá,2/5,Customer service kept me on hold for an hour. Terrible experience.
+R00638,2026-03-29,C0015,CONTOSO SMART WATCH,São Paulo ,5 stars,"Me encanta el Contoso Smart Watch, la entrega en São Paulo fue rapidísima."
+R00092,13/04/2026,C0553,contoso smart watch,Barcelona ,1,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00540,2026-07-26,C0554,Contoso Robot Vacuum,Bogotá,2 stars,Shipping to Bogotá took three weeks. I almost cancelled the order.
+R00574,2026/09/05,C0296,Contoso Smart Watch,SÃO PAULO,1/5,O Contoso Smart Watch parou de funcionar depois de uma semana. Muito decepcionado.
+R00561,08/08/2026,C0254,contoso air fryer,  Bogotá,1,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R01058,Oct 13 2026,C0357,Contoso Air Fryer,Madrid,3/5,"It's okay. Does what it says, nothing more."
+R00456,Jul 21 2026,C0590,CONTOSO ROBOT VACUUM,Rio de Janeiro, 4 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00980,04/02/2026,C0295,Contoso Smart Watch,Madrid ,2,Demasiado caro. Volveré a comprar en Fabrikam.
+R01075,2026/05/05,C0383,CONTOSO ROBOT VACUUM,ciudad de méxico,2 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00192,Aug 18 2026,C0385,Contoso Laptop Stand,Ciudad de México , 2 ,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00261,12/02/2026,C0285,Contoso Robot Vacuum,ciudad de méxico,2,The Contoso Robot Vacuum arrived damaged and the box was open. Not happy.
+R00733,15/03/2026,C0195,Contoso Robot Vacuum,Ciudad de México ,4 stars,"Me encanta el Contoso Robot Vacuum, la entrega en Ciudad de México fue rapidísima."
+R00068,2026/05/28,C0465,Contoso Air Fryer,MADRID,4/5,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00902,2026/08/08,C0182,CONTOSO SMART WATCH,Porto , 5 ,"Great value for money, the Contoso Smart Watch is worth every cent."
+R00652,Nov 15 2026,C0333,CONTOSO ROBOT VACUUM,Lisboa , 1 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Robot Vacuum parecido mais barato.
+R00088,2026/10/28,C0435,CONTOSO HEADPHONES X2,porto,2 stars,Customer service kept me on hold for an hour. Terrible experience.
+R00697,2026-09-15,C0124,CONTOSO ROBOT VACUUM,London , 5 ,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R00675,2026-02-24,C0576,Contoso Coffee Maker,Bogotá ,1,Customer service kept me on hold for an hour. Terrible experience.
+R00662,Jan 03 2026,C0120,Contoso Smart Watch,PORTO,1 stars,The Contoso Smart Watch arrived damaged and the box was open. Not happy.
+R00206,May 12 2026,C0503,contoso headphones x2,BOGOTÁ,4/5,"Producto correcto, nada especial. La entrega en Bogotá fue normal."
+R00447,Oct 13 2026,C0109,CONTOSO LAPTOP STAND,Rio de Janeiro ,3/5,"The Contoso Laptop Stand works fine, but the price went up a lot since last year."
+R00350,24/10/2026,C0132,Contoso Robot Vacuum,  Bogotá,3,"O Contoso Robot Vacuum é bom, mas a bateria dura menos do que o anunciado."
+R00208,Apr 22 2026,C0383,Contoso Headphones X2,Porto ,4,Love the Contoso Headphones X2. Setup took five minutes and it just works.
+R00484,Jan 07 2026,C0510,contoso headphones x2,Rio de Janeiro ,5,Adorei o Contoso Headphones X2! Chegou a Rio de Janeiro em dois dias e funciona perfeitamente.
+R00906,Jun 07 2026,C0248,Contoso Robot Vacuum,  Madrid,2,
+R00998,Jun 22 2026,C0040,CONTOSO SMART WATCH,porto,5/5,The support team in Porto solved my question about the Contoso Smart Watch the same day.
+R00028,25/06/2026,C0271,CONTOSO HEADPHONES X2,  Madrid,1/5,A entrega para Madrid atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R00914,19/08/2026,C0185,contoso headphones x2,Ciudad de México, 2 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00726,2026-09-17,C0433,contoso laptop stand,SÃO PAULO, 4 ,"Excelente qualidade, o Contoso Laptop Stand superou as minhas expectativas."
+R00693,2026-02-04,C0428,contoso air fryer,Lisboa ,5/5,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00392,06/08/2026,C0261,contoso air fryer,BARCELONA,3,"The Contoso Air Fryer works fine, but the price went up a lot since last year."
+R00462,2026-06-25,C0313,contoso robot vacuum,  São Paulo,1,A entrega para São Paulo atrasou 10 dias e ninguém respondeu aos meus e-mails.
+R01063,2026/02/01,C0100,CONTOSO AIR FRYER,porto, 5 ,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00848,01/10/2026,C0045,Contoso Smart Watch,MADRID,1 stars,Shipping to Madrid took three weeks. I almost cancelled the order.
+R00532,04/05/2026,C0533,contoso smart watch,SEATTLE,2/5,Demasiado caro. Volveré a comprar en Fabrikam.
+R00943,Apr 05 2026,C0313,CONTOSO ROBOT VACUUM,MADRID, 4 ,Adorei o Contoso Robot Vacuum! Chegou a Madrid em dois dias e funciona perfeitamente.
+R00672,2026/09/10,C0241,Contoso Robot Vacuum,Bogotá ,5,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R01006,2026/06/10,C0221,contoso robot vacuum,Lisboa ,4,"Muy buena relación calidad-precio, recomiendo el Contoso Robot Vacuum."
+R00862,Mar 13 2026,C0577,contoso robot vacuum,BARCELONA,4/5,"Me encanta el Contoso Robot Vacuum, la entrega en Barcelona fue rapidísima."
+R00091,2026/01/21,C0452,Contoso Smart Watch,São Paulo ,3/5,"Buen producto, pero el manual solo viene en inglés."
+R00648,2026/08/15,C0575,contoso air fryer,  Porto,1 stars,Shipping to Porto took three weeks. I almost cancelled the order.
+R00497,2026/03/18,C0032,contoso laptop stand,  Barcelona,1,El Contoso Laptop Stand llegó roto y el servicio al cliente no me ayudó.
+R00095,2026-08-30,C0575,contoso smart watch,Porto , 3 ,"It's okay. Does what it says, nothing more."
+R00931,Oct 26 2026,C0123,Contoso Air Fryer,madrid, 4 ,"Great value for money, the Contoso Air Fryer is worth every cent."
+R00623,2026-04-09,C0252,contoso air fryer,  Rio de Janeiro,4 stars,"Muy buena relación calidad-precio, recomiendo el Contoso Air Fryer."
+R00895,2026-04-01,C0146,Contoso Coffee Maker,ciudad de méxico,2 stars,O Contoso Coffee Maker parou de funcionar depois de uma semana. Muito decepcionado.
+R01048,2026/09/25,C0381,CONTOSO AIR FRYER,MADRID, 4 ,"It's okay. Does what it says, nothing more."
+R00563,2026-05-04,C0572,Contoso Laptop Stand,  Porto, 2 ,Customer service kept me on hold for an hour. Terrible experience.
+R00459,May 17 2026,C0332,CONTOSO ROBOT VACUUM,Rio de Janeiro ,4,The support team in Rio de Janeiro solved my question about the Contoso Robot Vacuum the same day.
+R00474,11/07/2026,C0397,contoso headphones x2,  London, 4 ,Comprei o Contoso Headphones X2 para oferecer. Ainda não sei se ela gostou.
+R01134,01/07/2026,C0468,contoso coffee maker,Ciudad de México, 5 ,"Excelente qualidade, o Contoso Coffee Maker superou as minhas expectativas."
+R00794,2026-07-24,C0357,contoso laptop stand,  Bogotá,5,The support team in Bogotá solved my question about the Contoso Laptop Stand the same day.
+R00295,2026-05-14,C0076,contoso coffee maker,MADRID,5 stars,Adorei o Contoso Coffee Maker! Chegou a Madrid em dois dias e funciona perfeitamente.
+R01137,May 24 2026,C0061,Contoso Coffee Maker,Ciudad de México,1/5,Shipping to Ciudad de México took three weeks. I almost cancelled the order.
+R00971,2026-07-21,C0496,contoso air fryer,  São Paulo,2,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00301,2026/02/13,C0555,contoso robot vacuum,Lisboa , 4 ,Love the Contoso Robot Vacuum. Setup took five minutes and it just works.
+R00986,09/10/2026,C0119,contoso air fryer,São Paulo,2,The Contoso Air Fryer arrived damaged and the box was open. Not happy.
+R00450,Aug 20 2026,C0407,Contoso Air Fryer,London,2/5,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00271,2026/07/12,C0107,Contoso Laptop Stand,Lisboa , 1 ,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00861,2026/02/12,C0147,CONTOSO LAPTOP STAND,Lisboa ,,Love the Contoso Laptop Stand. Setup took five minutes and it just works.
+R00932,25/09/2026,C0592,contoso air fryer,  Bogotá,3/5,"It's okay. Does what it says, nothing more."
+R00097,Jul 09 2026,C0159,contoso robot vacuum,São Paulo,2 stars,Demasiado caro. Volveré a comprar en Fabrikam.
+R00243,2026-08-06,C0254,contoso laptop stand,Bogotá,3 stars,"Producto correcto, nada especial. La entrega en Bogotá fue normal."
+R00076,May 28 2026,C0497,Contoso Headphones X2,Madrid,3,"Producto correcto, nada especial. La entrega en Madrid fue normal."
+R00878,Apr 19 2026,C0058,Contoso Coffee Maker,  London, 1 ,Demasiado caro. Volveré a comprar en Fabrikam.
+R00795,Mar 07 2026,C0090,contoso headphones x2,São Paulo ,3 stars,"O Contoso Headphones X2 é bom, mas a bateria dura menos do que o anunciado."
+R00823,2026/10/10,C0102,Contoso Coffee Maker,LONDON,2/5,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00015,Jun 09 2026,C0383,contoso robot vacuum,Ciudad de México ,4 stars,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Robot Vacuum.
+R01001,May 13 2026,C0131,Contoso Air Fryer,SÃO PAULO, 2 ,O Contoso Air Fryer parou de funcionar depois de uma semana. Muito decepcionado.
+R00055,Mar 20 2026,C0181,CONTOSO COFFEE MAKER,Ciudad de México ,2/5,El Contoso Coffee Maker llegó roto y el servicio al cliente no me ayudó.
+R00275,2026/03/03,C0213,contoso air fryer,bogotá,2 stars,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R01047,11/09/2026,C0538,contoso air fryer,PORTO,,"Excelente qualidade, o Contoso Air Fryer superou as minhas expectativas."
+R00202,08/01/2026,C0195,CONTOSO AIR FRYER,Rio de Janeiro,2 stars,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Air Fryer parecido mais barato.
+R00793,2026/01/02,C0018,CONTOSO ROBOT VACUUM,ciudad de méxico,3,"It's okay. Does what it says, nothing more."
+R01072,01/03/2026,C0487,Contoso Headphones X2,  Bogotá,1,O Contoso Headphones X2 parou de funcionar depois de uma semana. Muito decepcionado.
+R01106,13/11/2026,C0142,CONTOSO AIR FRYER,Ciudad de México ,4,O atendimento foi impecável quando liguei com uma dúvida sobre o Contoso Air Fryer.
+R01162,2026/10/30,C0135,contoso laptop stand,  Madrid,2/5,Caro demais para o que oferece. Na Fabrikam encontrei um Contoso Laptop Stand parecido mais barato.
+R00317,2026/06/22,C0333,contoso smart watch,porto,1/5,Shipping to Porto took three weeks. I almost cancelled the order.
+R00205,Oct 11 2026,C0303,Contoso Headphones X2,SÃO PAULO,5/5,Adorei o Contoso Headphones X2! Chegou a São Paulo em dois dias e funciona perfeitamente.
