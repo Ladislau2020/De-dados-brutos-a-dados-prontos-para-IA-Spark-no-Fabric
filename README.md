@@ -127,7 +127,7 @@ Na célula **0.2 · Reset**, muda para `RESET = True` e executa. Apaga as materi
 **Ladislau André**, Microsoft Certified Trainer (MCT) e arquiteto de soluções de Data & Analytics.
 
 - YouTube: [@ladislauandre98](https://www.youtube.com/@ladislauandre98)
-- LinkedIn: [o teu link]
+- LinkedIn: https://www.linkedin.com/in/ladislau-andr%C3%A9-data-analyst/
 
 Se este laboratório te ajudou, deixa uma ⭐ no repositório e partilha com quem está a aprender Microsoft Fabric.
 
